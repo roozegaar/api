@@ -42,7 +42,7 @@
       <div class="endpoint">
         <h3 data-i18n="daily_events">رویدادهای روزانه</h3>
         <div class="code-block"> 
-          <code>GET https://roozegaar.github.io/api/daily.html?calendar={calendar}&date={date}&lang={lang}</code> 
+          <code>GET https://roozegaar.github.io/calendar/api/daily.html?calendar={calendar}&date={date}&lang={lang}</code> 
         </div>
         <h4 data-i18n="parameters">پارامترها:</h4>
         <ul>
@@ -52,16 +52,16 @@
         </ul>
         <h4 data-i18n="examples">مثال‌ها:</h4>
         <div class="code-block"> 
-          <code>https://roozegaar.github.io/api/daily.html?calendar=persian&date=1404/01/01&lang=fa</code>
+          <code>https://roozegaar.github.io/calendar/api/daily.html?calendar=persian&date=1404/01/01&lang=fa</code>
           <br> 
-          <code>https://roozegaar.github.io/api/daily.html?calendar=gregorian&date=2024/03/20&lang=en</code>
+          <code>https://roozegaar.github.io/calendar/api/daily.html?calendar=gregorian&date=2024/03/20&lang=en</code>
           <br> 
         </div>
       </div>
       <div class="endpoint">
         <h3 data-i18n="monthly_events">رویدادهای ماهانه</h3>
         <div class="code-block"> 
-          <code>GET https://roozegaar.github.io/api/monthly.html?calendar={calendar}&yearMonth={yearMonth}&lang={lang}</code> 
+          <code>GET https://roozegaar.github.io/calendar/api/monthly.html?calendar={calendar}&yearMonth={yearMonth}&lang={lang}</code> 
         </div>
         <h4 data-i18n="parameters">پارامترها:</h4>
         <ul>
@@ -71,15 +71,15 @@
         </ul>
         <h4 data-i18n="examples">مثال‌ها:</h4>
         <div class="code-block"> 
-          <code>https://roozegaar.github.io/api/monthly.html?calendar=persian&yearMonth=1404/01&lang=fa</code>
+          <code>https://roozegaar.github.io/calendar/api/monthly.html?calendar=persian&yearMonth=1404/01&lang=fa</code>
           <br> 
-          <code>https://roozegaar.github.io/api/monthly.html?calendar=gregorian&yearMonth=2024/12&lang=en</code> 
+          <code>https://roozegaar.github.io/calendar/api/monthly.html?calendar=gregorian&yearMonth=2024/12&lang=en</code> 
         </div>
       </div>
       <div class="endpoint">
         <h3 data-i18n="advanced_events">رویدادهای پیشرفته (نامنظم با محاسبات زمانی)</h3>
         <div class="code-block"> 
-          <code>GET https://roozegaar.github.io/api/irregular.html?calendar={calendar}&date={date}&lang={lang}</code> 
+          <code>GET https://roozegaar.github.io/calendar/api/irregular.html?calendar={calendar}&date={date}&lang={lang}</code> 
         </div>
         <p> این بخش برای رویدادهایی است که بر اساس محاسبات متغیر یا قواعد خاص (مانند اول ماه قمری، آخرین جمعه ماه، یا تطبیق با اعتدال بهاری) تعیین می‌شوند. این داده‌ها با استفاده از <strong>JSON Rule System</strong> محاسبه و برگردانده می‌شوند. </p>
         <h4 data-i18n="parameters">پارامترها:</h4>
@@ -116,9 +116,9 @@
         </div>
         <h4 data-i18n="examples">مثال‌های درخواست:</h4>
         <div class="code-block"> 
-          <code>https://roozegaar.github.io/api/irregular.html?calendar=persian&date=1404/09/30&lang=fa</code>
+          <code>https://roozegaar.github.io/calendar/api/irregular.html?calendar=persian&date=1404/09/30&lang=fa</code>
           <br> 
-          <code>https://roozegaar.github.io/api/irregular.html?calendar=gregorian&date=2024/12/21&lang=en</code>
+          <code>https://roozegaar.github.io/calendar/api/irregular.html?calendar=gregorian&date=2024/12/21&lang=en</code>
           <br> 
         </div>
       </div>
@@ -128,19 +128,19 @@
       <div class="code-block"> 
         <pre><code>
 async function getDailyEvents() {
-    const response = await fetch('https://roozegaar.github.io/api/daily.html?calendar=persian&date=1404/01/01&lang=fa');
+    const response = await fetch('https://roozegaar.github.io/calendar/api/daily.html?calendar=persian&date=1404/01/01&lang=fa');
     const data = await response.json();
     console.log(data);
 }
 
 async function getMonthlyEvents() {
-    const response = await fetch('https://roozegaar.github.io/api/monthly.html?calendar=persian&yearMonth=1404/01&lang=fa');
+    const response = await fetch('https://roozegaar.github.io/calendar/api/monthly.html?calendar=persian&yearMonth=1404/01&lang=fa');
     const data = await response.json();
     console.log(data);
 }
 
 async function getAdvancedDailyEvents() {
-    const response = await fetch('https://roozegaar.github.io/api/irregular.html?calendar=persian&date=1404/12/25&lang=fa');
+    const response = await fetch('https://roozegaar.github.io/calendar/api/irregular.html?calendar=persian&date=1404/12/25&lang=fa');
     const data = await response.json();
     console.log(data);
 }</code></pre> 
@@ -150,9 +150,9 @@ async function getAdvancedDailyEvents() {
       <h2 data-i18n="direct_usage">🔧 نحوه استفاده مستقیم</h2>
       <div class="code-block"> 
         <pre><code>
-https://roozegaar.github.io/api/daily.html?calendar=persian&date=1404/01/01&lang=fa
+https://roozegaar.github.io/calendar/api/daily.html?calendar=persian&date=1404/01/01&lang=fa
 
-fetch('https://roozegaar.github.io/api/daily.html?calendar=persian&date=1404/01/01&lang=fa')
+fetch('https://roozegaar.github.io/calendar/api/daily.html?calendar=persian&date=1404/01/01&lang=fa')
     .then(response => response.json())
     .then(data => console.log(data));</code></pre> 
       </div>
