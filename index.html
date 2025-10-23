@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<!--
+  Roozegaar API - Persian Calendar & Events Service
+  @version 1.0.0
+  @copyright (c) 2024 Mehdi Dimyadi - All rights reserved
+  @license MIT - https://github.com/MEHDIMYADI
+  @author Mehdi Dimyadi <mahdi2006d@gmail.com>
+  @website https://dimyadi.ir
+  @repository https://github.com/MEHDIMYADI
+  
+  Description: Main interface for Roozegaar API
+  Features: Persian date display, holiday calendar, event management
+  
+  Usage Terms:
+  - Personal and commercial use permitted with attribution
+  - Modification requires maintaining this notice
+  - No guarantee for religious date accuracy
+-->
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title">Roozegaar Events API</title>
+  <link rel="stylesheet" href="assets/css/style.css"> 
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <h1>📅 <span data-i18n="title">Roozegaar Events API</span></h1>
+        <div class="toggles">
+          <button id="langToggle" class="toggle-btn" data-i18n="lang_toggle">EN</button>
+          <button id="themeToggle" class="toggle-btn" data-i18n="theme_toggle">🌙</button>
+        </div>
+      </div>
+      <p data-i18n="tagline">API سرویس رویدادهای تقویم شمسی و میلادی</p>
+    </header>
+    <section class="documentation">
+      <h2 data-i18n="docs_title">📖 مستندات API</h2>
+      <div class="endpoint">
+        <h3 data-i18n="daily_events">رویدادهای روزانه</h3>
+        <div class="code-block"> 
+          <code>GET https://roozegaar.github.io/api/daily.html?calendar={calendar}&date={date}&lang={lang}</code> 
+        </div>
+        <h4 data-i18n="parameters">پارامترها:</h4>
+        <ul>
+          <li><strong>calendar</strong>: persian, gregorian</li>
+          <li><strong>date</strong>: فرمت تاریخ (مثال: 1404/01/01)</li>
+          <li><strong>lang</strong>: fa, en</li>
+        </ul>
+        <h4 data-i18n="examples">مثال‌ها:</h4>
+        <div class="code-block"> 
+          <code>https://roozegaar.github.io/api/daily.html?calendar=persian&date=1404/01/01&lang=fa</code>
+          <br> 
+          <code>https://roozegaar.github.io/api/daily.html?calendar=gregorian&date=2024/03/20&lang=en</code>
+          <br> 
+        </div>
+      </div>
+      <div class="endpoint">
+        <h3 data-i18n="monthly_events">رویدادهای ماهانه</h3>
+        <div class="code-block"> 
+          <code>GET https://roozegaar.github.io/api/monthly.html?calendar={calendar}&yearMonth={yearMonth}&lang={lang}</code> 
+        </div>
+        <h4 data-i18n="parameters">پارامترها:</h4>
+        <ul>
+          <li><strong>calendar</strong>: persian, gregorian</li>
+          <li><strong>yearMonth</strong>: سال/ماه (مثال: 1404/01)</li>
+          <li><strong>lang</strong>: fa, en</li>
+        </ul>
+        <h4 data-i18n="examples">مثال‌ها:</h4>
+        <div class="code-block"> 
+          <code>https://roozegaar.github.io/api/monthly.html?calendar=persian&yearMonth=1404/01&lang=fa</code>
+          <br> 
+          <code>https://roozegaar.github.io/api/monthly.html?calendar=gregorian&yearMonth=2024/12&lang=en</code> 
+        </div>
+      </div>
+      <div class="endpoint">
+        <h3 data-i18n="advanced_events">رویدادهای پیشرفته (نامنظم با محاسبات زمانی)</h3>
+        <div class="code-block"> 
+          <code>GET https://roozegaar.github.io/api/irregular.html?calendar={calendar}&date={date}&lang={lang}</code> 
+        </div>
+        <p> این بخش برای رویدادهایی است که بر اساس محاسبات متغیر یا قواعد خاص (مانند اول ماه قمری، آخرین جمعه ماه، یا تطبیق با اعتدال بهاری) تعیین می‌شوند. این داده‌ها با استفاده از <strong>JSON Rule System</strong> محاسبه و برگردانده می‌شوند. </p>
+        <h4 data-i18n="parameters">پارامترها:</h4>
+        <ul>
+          <li><strong>calendar</strong>: persian, gregorian</li>
+          <li><strong>date</strong>: تاریخ مورد نظر برای بررسی (مثلاً 1404/12/25)</li>
+          <li><strong>lang</strong>: fa یا en</li>
+        </ul>
+        <h4>ساختار خروجی JSON:</h4>
+        <div class="code-block"> 
+<pre><code>
+{
+  "calendar": "persian",
+  "date": "1404/12/25",
+  "events": [
+    {
+      "type": "irregular",
+      "title_fa": "شب یلدا",
+      "title_en": "Yalda Night",
+      "description_fa": "بلندترین شب سال در نیم‌کره شمالی",
+      "description_en": "The longest night of the year in the Northern Hemisphere",
+      "rule": {
+        "repeat": "yearly",
+        "calendar": "gregorian",
+        "conditions": {
+          "month": 12,
+          "day": 21
+        },
+        "linked_to": "winter_solstice"
+      }
+    }
+  ]
+}</code></pre> 
+        </div>
+        <h4 data-i18n="examples">مثال‌های درخواست:</h4>
+        <div class="code-block"> 
+          <code>https://roozegaar.github.io/api/irregular.html?calendar=persian&date=1404/09/30&lang=fa</code>
+          <br> 
+          <code>https://roozegaar.github.io/api/irregular.html?calendar=gregorian&date=2024/12/21&lang=en</code>
+          <br> 
+        </div>
+      </div>
+    </section>
+    <section class="examples">
+      <h2 data-i18n="js_example">💡 مثال استفاده در JavaScript</h2>
+      <div class="code-block"> 
+        <pre><code>
+async function getDailyEvents() {
+    const response = await fetch('https://roozegaar.github.io/api/daily.html?calendar=persian&date=1404/01/01&lang=fa');
+    const data = await response.json();
+    console.log(data);
+}
+
+async function getMonthlyEvents() {
+    const response = await fetch('https://roozegaar.github.io/api/monthly.html?calendar=persian&yearMonth=1404/01&lang=fa');
+    const data = await response.json();
+    console.log(data);
+}
+
+async function getAdvancedDailyEvents() {
+    const response = await fetch('https://roozegaar.github.io/api/irregular.html?calendar=persian&date=1404/12/25&lang=fa');
+    const data = await response.json();
+    console.log(data);
+}</code></pre> 
+      </div>
+    </section>
+    <section class="examples">
+      <h2 data-i18n="direct_usage">🔧 نحوه استفاده مستقیم</h2>
+      <div class="code-block"> 
+        <pre><code>
+https://roozegaar.github.io/api/daily.html?calendar=persian&date=1404/01/01&lang=fa
+
+fetch('https://roozegaar.github.io/api/daily.html?calendar=persian&date=1404/01/01&lang=fa')
+    .then(response => response.json())
+    .then(data => console.log(data));</code></pre> 
+      </div>
+    </section>
+    <footer>
+      <div class="roozegaar-copyright">
+        <div class="copyright-text"> 
+          <p data-i18n="footer_note">Roozegaar API. All rights reserved. | Developed with ❤️ by Mehdi Dimyadi © <span id="currentYear"></span></p>
+        </div>
+        <div class="developer-links"> 
+          <a href="https://dimyadi.ir" class="dev-link" target="_blank" data-i18n="personal_website">Developer Website</a> 
+          <a href="https://github.com/MEHDIMYADI" class="dev-link" target="_blank" data-i18n="github_profile">GitHub Profile</a> 
+          <a href="mailto:mahdi2006d@gmail.com" class="dev-link" data-i18n="contact">Contact Developer</a> 
+          <a href="./copyright.html" class="dev-link" data-i18n="copyright">Contact Developer</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/jalaali.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

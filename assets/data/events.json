@@ -1,0 +1,4897 @@
+{
+  "calendar_events": {
+    "persian": {
+      "fixed_events": [
+        {
+          "month": 1,
+          "day": 1,
+          "title_fa": "آغاز نوروز",
+          "title_en": "Nowruz (Persian New Year)",
+          "description_fa": "آغاز سال جدید هجری شمسی",
+          "description_en": "Start of the Solar Hijri new year",
+          "is_holiday": true,
+          "priority": 1
+        },
+        {
+          "month": 1,
+          "day": 2,
+          "title_fa": "عید نوروز",
+          "title_en": "Nowruz Holiday",
+          "description_fa": "تعطیلی عید نوروز",
+          "description_en": "Nowruz holiday",
+          "is_holiday": true,
+          "priority": 1
+        },
+        {
+          "month": 1,
+          "day": 2,
+          "title_fa": "هجوم مأموران ستم‌شاهی پهلوی به مدرسهٔ فیضیهٔ قم",
+          "title_en": "Attack of Pahlavi regime agents on Feyzieh School",
+          "description_fa": "هجوم مأموران ستم‌شاهی پهلوی به مدرسهٔ فیضیهٔ قم (۱۳۴۲ ه‍.ش)",
+          "description_en": "Attack of Pahlavi regime agents on Feyzieh School (1963)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 2,
+          "title_fa": "آغاز عملیات فتح‌المبین",
+          "title_en": "Beginning of Fath-ol-Mobin Operation",
+          "description_fa": "آغاز عملیات فتح‌المبین (۱۳۶۱ ه‍.ش)",
+          "description_en": "Beginning of Fath-ol-Mobin Operation (1982)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 3,
+          "title_fa": "عید نوروز",
+          "title_en": "Nowruz Holiday",
+          "description_fa": "تعطیلی عید نوروز",
+          "description_en": "Nowruz holiday",
+          "is_holiday": true,
+          "priority": 1
+        },
+        {
+          "month": 1,
+          "day": 4,
+          "title_fa": "عید نوروز",
+          "title_en": "Nowruz Holiday",
+          "description_fa": "تعطیلی عید نوروز",
+          "description_en": "Nowruz holiday",
+          "is_holiday": true,
+          "priority": 1
+        },
+        {
+          "month": 1,
+          "day": 6,
+          "title_fa": "زادروز زرتشت پیامبر",
+          "title_en": "Prophet Zoroaster's Birthday",
+          "description_fa": "زادروز زرتشت پیامبر",
+          "description_en": "Prophet Zoroaster's Birthday",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 7,
+          "title_fa": "روز هنرهای نمایشی",
+          "title_en": "Performing Arts Day",
+          "description_fa": "روز هنرهای نمایشی",
+          "description_en": "Performing Arts Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 12,
+          "title_fa": "روز جمهوری اسلامی ایران",
+          "title_en": "Islamic Republic Day",
+          "description_fa": "سالروز تأسیس جمهوری اسلامی ایران",
+          "description_en": "Anniversary of the Islamic Republic of Iran",
+          "is_holiday": true,
+          "priority": 2
+        },
+        {
+          "month": 1,
+          "day": 13,
+          "title_fa": "روز طبیعت",
+          "title_en": "Nature Day (Sizdah Bedar)",
+          "description_fa": "روز طبیعت",
+          "description_en": "Nature Day (Sizdah Bedar)",
+          "is_holiday": true,
+          "priority": 1
+        },
+        {
+          "month": 1,
+          "day": 15,
+          "title_fa": "روز ذخایر ژنتیکی و زیستی",
+          "title_en": "Genetic and Biological Resources Day",
+          "description_fa": "روز ذخایر ژنتیکی و زیستی",
+          "description_en": "Genetic and Biological Resources Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 18,
+          "title_fa": "روز سلامتی",
+          "title_en": "Health Day",
+          "description_fa": "روز سلامتی",
+          "description_en": "Health Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 19,
+          "title_fa": "شهادت آیت‌اللّه سیدمحمدباقر صدر و خواهر ایشان بنت‌الهدی",
+          "title_en": "Martyrdom of Ayatollah Seyed Mohammad Baqer al-Sadr and his sister Bint al-Huda",
+          "description_fa": "شهادت آیت‌اللّه سیدمحمدباقر صدر و خواهر ایشان بنت‌الهدی به دست حکومت بعث عراق (۱۳۵۹ ه‍.ش)",
+          "description_en": "Martyrdom of Ayatollah Seyed Mohammad Baqer al-Sadr and his sister Bint al-Huda by the Iraqi Baath regime (1980)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 20,
+          "title_fa": "روز ملی فناوری هسته‌ای",
+          "title_en": "National Nuclear Technology Day",
+          "description_fa": "روز ملی فناوری هسته‌ای",
+          "description_en": "National Nuclear Technology Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 20,
+          "title_fa": "شهادت سید مرتضی آوینی",
+          "title_en": "Martyrdom of Morteza Avini",
+          "description_fa": "شهادت سید مرتضی آوینی",
+          "description_en": "Martyrdom of Morteza Avini",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 20,
+          "title_fa": "روز هنر انقلاب اسلامی",
+          "title_en": "Islamic Revolution Art Day",
+          "description_fa": "روز هنر انقلاب اسلامی",
+          "description_en": "Islamic Revolution Art Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 21,
+          "title_fa": "شهادت امیر سپهبد علی صیاد شیرازی",
+          "title_en": "Martyrdom of Amir Sepahbod Ali Sayyad Shirazi",
+          "description_fa": "شهادت امیر سپهبد علی صیاد شیرازی (۱۳۷۸ ه‍.ش)",
+          "description_en": "Martyrdom of Amir Sepahbod Ali Sayyad Shirazi (1999)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 21,
+          "title_fa": "سالروز افتتاح حساب شمارهٔ ۱۰۰ به فرمان حضرت امام خمینی",
+          "title_en": "Anniversary of the opening of account No. 100 by order of Imam Khomeini",
+          "description_fa": "سالروز افتتاح حساب شمارهٔ ۱۰۰ به فرمان حضرت امام خمینی (ره) و تأسیس بنیاد مسکن انقلاب اسلامی (۱۳۵۸ ه‍.ش)",
+          "description_en": "Anniversary of the opening of account No. 100 by order of Imam Khomeini and the establishment of the Islamic Revolution Housing Foundation (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 25,
+          "title_fa": "روز بزرگداشت عطار نیشابوری",
+          "title_en": "Attar Neyshaburi Commemoration Day",
+          "description_fa": "روز بزرگداشت عطار نیشابوری",
+          "description_en": "Attar Neyshaburi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 29,
+          "title_fa": "روز ارتش جمهوری اسلامی و نیروی زمینی",
+          "title_en": "Islamic Republic Army and Ground Force Day",
+          "description_fa": "روز ارتش جمهوری اسلامی و نیروی زمینی",
+          "description_en": "Islamic Republic Army and Ground Force Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 30,
+          "title_fa": "روز آزمایشگاهیان",
+          "title_en": "Laboratory Staff Day",
+          "description_fa": "روز آزمایشگاهیان",
+          "description_en": "Laboratory Staff Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 31,
+          "title_fa": "روز گندم و نان",
+          "title_en": "Wheat and Bread Day",
+          "description_fa": "روز گندم و نان",
+          "description_en": "Wheat and Bread Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 1,
+          "title_fa": "روز بزرگداشت سعدی",
+          "title_en": "Saadi Shirazi Commemoration Day",
+          "description_fa": "روز بزرگداشت سعدی",
+          "description_en": "Saadi Shirazi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 1,
+          "title_fa": "روز نثر فارسی",
+          "title_en": "Persian Prose Day",
+          "description_fa": "روز نثر فارسی",
+          "description_en": "Persian Prose Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 1,
+          "title_fa": "روز شهدای ورزشکار",
+          "title_en": "Athlete Martyrs Day",
+          "description_fa": "روز شهدای ورزشکار",
+          "description_en": "Athlete Martyrs Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 2,
+          "title_fa": "تأسیس سپاه پاسداران انقلاب اسلامی",
+          "title_en": "Establishment of the Islamic Revolutionary Guard Corps",
+          "description_fa": "تأسیس سپاه پاسداران انقلاب اسلامی (۱۳۵۸ ه‍.ش)",
+          "description_en": "Establishment of the Islamic Revolutionary Guard Corps (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 2,
+          "title_fa": "سالروز اعلام انقلاب فرهنگی",
+          "title_en": "Anniversary of the Cultural Revolution Declaration",
+          "description_fa": "سالروز اعلام انقلاب فرهنگی (۱۳۵۹ ه‍.ش)",
+          "description_en": "Anniversary of the Cultural Revolution Declaration (1980)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 2,
+          "title_fa": "روز زمین پاک",
+          "title_en": "Earth Day",
+          "description_fa": "روز زمین پاک",
+          "description_en": "Earth Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 3,
+          "title_fa": "روز بزرگداشت شیخ بهایی",
+          "title_en": "Sheikh Bahai Commemoration Day",
+          "description_fa": "روز بزرگداشت شیخ بهایی",
+          "description_en": "Sheikh Bahai Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 3,
+          "title_fa": "روز معماری",
+          "title_en": "Architecture Day",
+          "description_fa": "روز معماری",
+          "description_en": "Architecture Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 3,
+          "title_fa": "سالروز شهادت امیر سپهبد قرنی",
+          "title_en": "Anniversary of the Martyrdom of Amir Sepahbod Qorani",
+          "description_fa": "سالروز شهادت امیر سپهبد قرنی (۱۳۵۸ ه‍.ش)",
+          "description_en": "Anniversary of the Martyrdom of Amir Sepahbod Qorani (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 5,
+          "title_fa": "شکست حملهٔ نظامی آمریکا به ایران در طبس",
+          "title_en": "Failure of the US Military Attack on Iran in Tabas",
+          "description_fa": "شکست حملهٔ نظامی آمریکا به ایران در طبس (۱۳۵۹ ه‍.ش)",
+          "description_en": "Failure of the US Military Attack on Iran in Tabas (1980)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 7,
+          "title_fa": "روز ایمنی حمل و نقل",
+          "title_en": "Transportation Safety Day",
+          "description_fa": "روز ایمنی حمل و نقل",
+          "description_en": "Transportation Safety Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 9,
+          "title_fa": "روز شوراها",
+          "title_en": "Councils Day",
+          "description_fa": "روز شوراها",
+          "description_en": "Councils Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 9,
+          "title_fa": "روز روان‌شناس و مشاور",
+          "title_en": "Psychologist and Counselor Day",
+          "description_fa": "روز روان‌شناس و مشاور",
+          "description_en": "Psychologist and Counselor Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 10,
+          "title_fa": "روز ملی خلیج فارس",
+          "title_en": "National Persian Gulf Day",
+          "description_fa": "روز ملی خلیج فارس",
+          "description_en": "National Persian Gulf Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 10,
+          "title_fa": "آغاز عملیات بیت‌المقدس",
+          "title_en": "Beginning of Beit ol-Moqaddas Operation",
+          "description_fa": "آغاز عملیات بیت‌المقدس (۱۳۶۱ ه‍.ش)",
+          "description_en": "Beginning of Beit ol-Moqaddas Operation (1982)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 12,
+          "title_fa": "شهادت استاد مرتضی مطهری",
+          "title_en": "Martyrdom of Professor Morteza Motahari",
+          "description_fa": "شهادت استاد مرتضی مطهری (۱۳۵۸ ه‍.ش)",
+          "description_en": "Martyrdom of Professor Morteza Motahari (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 12,
+          "title_fa": "روز معلم",
+          "title_en": "Teacher's Day",
+          "description_fa": "روز معلم",
+          "description_en": "Teacher's Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 15,
+          "title_fa": "روز بزرگداشت شیخ صدوق",
+          "title_en": "Sheikh Saduq Commemoration Day",
+          "description_fa": "روز بزرگداشت شیخ صدوق",
+          "description_en": "Sheikh Saduq Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 15,
+          "title_fa": "روز صنعت بتن آماده",
+          "title_en": "Ready-Mix Concrete Industry Day",
+          "description_fa": "روز صنعت بتن آماده",
+          "description_en": "Ready-Mix Concrete Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 15,
+          "title_fa": "روز صنعت تهویه مطبوع",
+          "title_en": "HVAC Industry Day",
+          "description_fa": "روز صنعت تهویه مطبوع",
+          "description_en": "HVAC Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 18,
+          "title_fa": "روز بیماری‌های خاص و صعب‌العلاج",
+          "title_en": "Special and Incurable Diseases Day",
+          "description_fa": "روز بیماری‌های خاص و صعب‌العلاج",
+          "description_en": "Special and Incurable Diseases Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 19,
+          "title_fa": "روز بزرگداشت شیخ کلینی",
+          "title_en": "Sheikh Kolayni Commemoration Day",
+          "description_fa": "روز بزرگداشت شیخ کلینی",
+          "description_en": "Sheikh Kolayni Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 19,
+          "title_fa": "روز اسناد ملی و میراث مکتوب",
+          "title_en": "National Documents and Written Heritage Day",
+          "description_fa": "روز اسناد ملی و میراث مکتوب",
+          "description_en": "National Documents and Written Heritage Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 20,
+          "title_fa": "روز گل محمدی و گلاب",
+          "title_en": "Mohammadi Rose and Rose Water Day",
+          "description_fa": "روز گل محمدی و گلاب",
+          "description_en": "Mohammadi Rose and Rose Water Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 22,
+          "title_fa": "روز مشاغل خانگی و تولید خانواده‌محور",
+          "title_en": "Home-Based Jobs and Family-Oriented Production Day",
+          "description_fa": "روز مشاغل خانگی و تولید خانواده‌محور",
+          "description_en": "Home-Based Jobs and Family-Oriented Production Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 24,
+          "title_fa": "لغو امتیاز تنباکو به فتوای آیت‌الله میرزا حسن شیرازی",
+          "title_en": "Cancellation of the Tobacco Concession by the Fatwa of Ayatollah Mirza Hassan Shirazi",
+          "description_fa": "لغو امتیاز تنباکو به فتوای آیت‌الله میرزا حسن شیرازی (۱۲۷۰ ه‍.ش)",
+          "description_en": "Cancellation of the Tobacco Concession by the Fatwa of Ayatollah Mirza Hassan Shirazi (1891)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 25,
+          "title_fa": "روز پاسداشت زبان فارسی و بزرگداشت حکیم ابوالقاسم فردوسی",
+          "title_en": "Persian Language Day and Commemoration of Hakim Abolqasem Ferdowsi",
+          "description_fa": "روز پاسداشت زبان فارسی و بزرگداشت حکیم ابوالقاسم فردوسی",
+          "description_en": "Persian Language Day and Commemoration of Hakim Abolqasem Ferdowsi",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 27,
+          "title_fa": "روز ارتباطات و روابط عمومی",
+          "title_en": "Communications and Public Relations Day",
+          "description_fa": "روز ارتباطات و روابط عمومی",
+          "description_en": "Communications and Public Relations Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 28,
+          "title_fa": "روز بزرگداشت حکیم عمر خیام",
+          "title_en": "Hakim Omar Khayyam Commemoration Day",
+          "description_fa": "روز بزرگداشت حکیم عمر خیام",
+          "description_en": "Hakim Omar Khayyam Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 30,
+          "title_fa": "روز ملی جمعیت",
+          "title_en": "National Population Day",
+          "description_fa": "روز ملی جمعیت",
+          "description_en": "National Population Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 31,
+          "title_fa": "روز اهدای عضو، اهدای زندگی",
+          "title_en": "Organ Donation, Gift of Life Day",
+          "description_fa": "روز اهدای عضو، اهدای زندگی",
+          "description_en": "Organ Donation, Gift of Life Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 31,
+          "title_fa": "روز بوم‌گردی",
+          "title_en": "Eco-Tourism Day",
+          "description_fa": "روز بوم‌گردی",
+          "description_en": "Eco-Tourism Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 1,
+          "title_fa": "روز بهره‌وری و بهینه‌سازی مصرف",
+          "title_en": "Productivity and Consumption Optimization Day",
+          "description_fa": "روز بهره‌وری و بهینه‌سازی مصرف",
+          "description_en": "Productivity and Consumption Optimization Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 1,
+          "title_fa": "روز بزرگداشت ملاصدرا (صدرالمتألهین)",
+          "title_en": "Molla Sadra (Sadr al-Mote'allihin) Commemoration Day",
+          "description_fa": "روز بزرگداشت ملاصدرا (صدرالمتألهین)",
+          "description_en": "Molla Sadra (Sadr al-Mote'allihin) Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 3,
+          "title_fa": "فتح خرمشهر در عملیات بیت‌المقدس",
+          "title_en": "Liberation of Khorramshahr in Beit ol-Moqaddas Operation",
+          "description_fa": "فتح خرمشهر در عملیات بیت‌المقدس (۱۳۶۱ ه‍.ش) و روز مقاومت، ایثار و پیروزی",
+          "description_en": "Liberation of Khorramshahr in Beit ol-Moqaddas Operation (1982) and Day of Resistance, Sacrifice and Victory",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 4,
+          "title_fa": "روز مقاومت و پایداری",
+          "title_en": "Resistance and Stability Day",
+          "description_fa": "روز مقاومت و پایداری",
+          "description_en": "Resistance and Stability Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 4,
+          "title_fa": "روز دزفول",
+          "title_en": "Dezful Day",
+          "description_fa": "روز دزفول",
+          "description_en": "Dezful Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 5,
+          "title_fa": "روز نسیم مهر",
+          "title_en": "Nasim Mehr Day",
+          "description_fa": "روز نسیم مهر (روز حمایت از خانواده زندانیان)",
+          "description_en": "Nasim Mehr Day (Day of Support for Prisoners' Families)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 7,
+          "title_fa": "افتتاح اولین دورهٔ مجلس شورای اسلامی",
+          "title_en": "Opening of the First Term of the Islamic Consultative Assembly",
+          "description_fa": "افتتاح اولین دورهٔ مجلس شورای اسلامی (۱۳۵۹ ه‍.ش)",
+          "description_en": "Opening of the First Term of the Islamic Consultative Assembly (1980)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 7,
+          "title_fa": "روز نقشه‌برداری",
+          "title_en": "Surveying Day",
+          "description_fa": "روز نقشه‌برداری",
+          "description_en": "Surveying Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 8,
+          "title_fa": "روز مشاور املاک",
+          "title_en": "Real Estate Consultant Day",
+          "description_fa": "روز مشاور املاک",
+          "description_en": "Real Estate Consultant Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 14,
+          "title_fa": "رحلت حضرت امام خمینی (ره)",
+          "title_en": "Demise of Imam Khomeini",
+          "description_fa": "رحلت حضرت امام خمینی (ره) رهبر کبیر انقلاب و بنیان‌گذار جمهوری اسلامی ایران (۱۳۶۸ ه‍.ش)",
+          "description_en": "Demise of Imam Khomeini, the great leader of the revolution and founder of the Islamic Republic of Iran (1989)",
+          "is_holiday": true,
+          "priority": 2
+        },
+        {
+          "month": 3,
+          "day": 14,
+          "title_fa": "انتخاب حضرت آیت‌الله امام خامنه‌ای به رهبری",
+          "title_en": "Election of Ayatollah Imam Khamenei as Leader",
+          "description_fa": "انتخاب حضرت آیت‌الله امام خامنه‌ای به رهبری (۱۳۶۸ ه‍.ش)",
+          "description_en": "Election of Ayatollah Imam Khamenei as Leader (1989)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 15,
+          "title_fa": "قیام ۱۵ خرداد",
+          "title_en": "15 Khordad Uprising",
+          "description_fa": "قیام خونین ۱۵ خرداد (۱۳۴۲ ه‍.ش)",
+          "description_en": "The bloody uprising of 15 Khordad (1963)",
+          "is_holiday": true,
+          "priority": 2
+        },
+        {
+          "month": 3,
+          "day": 15,
+          "title_fa": "زندانی شدن حضرت امام خمینی (ره)",
+          "title_en": "Imprisonment of Imam Khomeini",
+          "description_fa": "زندانی شدن حضرت امام خمینی (ره) به دست مأموران ستم شاهی پهلوی (۱۳۴۲ ه‍.ش)",
+          "description_en": "Imprisonment of Imam Khomeini by Pahlavi regime agents (1963)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 20,
+          "title_fa": "روز صنایع دستی",
+          "title_en": "Handicrafts Day",
+          "description_fa": "روز صنایع دستی",
+          "description_en": "Handicrafts Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 20,
+          "title_fa": "روز ملی فرش",
+          "title_en": "National Carpet Day",
+          "description_fa": "روز ملی فرش",
+          "description_en": "National Carpet Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 20,
+          "title_fa": "شهادت آیت‌الله سعیدی",
+          "title_en": "Martyrdom of Ayatollah Sa'idi",
+          "description_fa": "شهادت آیت‌الله سعیدی به دست مأموران ستم‌شاهی پهلوی (۱۳۴۹ ه‍.ش)",
+          "description_en": "Martyrdom of Ayatollah Sa'idi by Pahlavi regime agents (1970)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 26,
+          "title_fa": "شهادت سربازان دلیر اسلام",
+          "title_en": "Martyrdom of Brave Soldiers of Islam",
+          "description_fa": "شهادت سربازان دلیر اسلام: بخارایی، امانی، صفار هرندی و نیک‌نژاد (۱۳۴۴ ه‍.ش)",
+          "description_en": "Martyrdom of Brave Soldiers of Islam: Bakhtiyari, Amani, Safar Herandi and Niknejad (1965)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 27,
+          "title_fa": "روز جهاد کشاورزی",
+          "title_en": "Agricultural Jihad Day",
+          "description_fa": "روز جهاد کشاورزی (تشکیل جهاد سازندگی به فرمان حضرت امام خمینی (ره)) (۱۳۵۸ ه‍.ش)",
+          "description_en": "Agricultural Jihad Day (Establishment of Jihad for Construction by order of Imam Khomeini) (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 29,
+          "title_fa": "درگذشت دکتر علی شریعتی",
+          "title_en": "Death of Dr. Ali Shariati",
+          "description_fa": "درگذشت دکتر علی شریعتی (۱۳۵۶ ه‍.ش)",
+          "description_en": "Death of Dr. Ali Shariati (1977)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 30,
+          "title_fa": "شهادت زائران حرم رضوی",
+          "title_en": "Martyrdom of Pilgrims to the Holy Shrine of Imam Reza",
+          "description_fa": "شهادت زائران حرم رضوی (ع) به دست ایادی آمریکا (عاشورای ۱۳۷۳ ه‍.ش)",
+          "description_en": "Martyrdom of Pilgrims to the Holy Shrine of Imam Reza (AS) by American agents (Ashura 1994)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 30,
+          "title_fa": "روز صنعت موتورسیکلت",
+          "title_en": "Motorcycle Industry Day",
+          "description_fa": "روز صنعت موتورسیکلت",
+          "description_en": "Motorcycle Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 31,
+          "title_fa": "شهادت دکتر مصطفی چمران",
+          "title_en": "Martyrdom of Dr. Mostafa Chamran",
+          "description_fa": "شهادت دکتر مصطفی چمران (۱۳۶۰ ه‍.ش)",
+          "description_en": "Martyrdom of Dr. Mostafa Chamran (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 31,
+          "title_fa": "روز بسیج استادان",
+          "title_en": "Professors' Basij Day",
+          "description_fa": "روز بسیج استادان",
+          "description_en": "Professors' Basij Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 1,
+          "title_fa": "سالروز صدور فرمان حضرت امام خمینی مبنی بر تأسیس سازمان تبلیغات اسلامی",
+          "title_en": "Anniversary of the issuance of Imam Khomeini's order for the establishment of the Islamic Propagation Organization",
+          "description_fa": "سالروز صدور فرمان حضرت امام خمینی رحمة‌الله علیه مبنی بر تأسیس سازمان تبلیغات اسلامی (۱۳۶۰ ه‍.ش)",
+          "description_en": "Anniversary of the issuance of Imam Khomeini's order for the establishment of the Islamic Propagation Organization (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 1,
+          "title_fa": "روز تبلیغ و اطلاع‌رسانی دینی",
+          "title_en": "Religious Propagation and Information Day",
+          "description_fa": "روز تبلیغ و اطلاع‌رسانی دینی",
+          "description_en": "Religious Propagation and Information Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 1,
+          "title_fa": "روز اصناف",
+          "title_en": "Guilds Day",
+          "description_fa": "روز اصناف",
+          "description_en": "Guilds Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 5,
+          "title_fa": "روز صنعت ابزارآلات",
+          "title_en": "Tool Industry Day",
+          "description_fa": "روز صنعت ابزارآلات",
+          "description_en": "Tool Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 6,
+          "title_fa": "روز عینک‌سازی و بینایی‌سنجی",
+          "title_en": "Optometry and Vision Science Day",
+          "description_fa": "روز عینک‌سازی و بینایی‌سنجی",
+          "description_en": "Optometry and Vision Science Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 7,
+          "title_fa": "شهادت آیت‌الله دکتر بهشتی و ۷۲ تن از یاران",
+          "title_en": "Martyrdom of Ayatollah Dr. Beheshti and 72 of his companions",
+          "description_fa": "شهادت مظلومانهٔ آیت‌الله دکتر بهشتی و ۷۲ تن از یاران حضرت امام خمینی (ره) با انفجار بمب به دست منافقان در دفتر مرکزی حزب جمهوری اسلامی (۱۳۶۰ ه‍.ش)",
+          "description_en": "Martyrdom of Ayatollah Dr. Beheshti and 72 of his companions by a bomb explosion by hypocrites in the central office of the Islamic Republic Party (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 7,
+          "title_fa": "روز قوهٔ قضائیه",
+          "title_en": "Judiciary Day",
+          "description_fa": "روز قوهٔ قضائیه",
+          "description_en": "Judiciary Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 7,
+          "title_fa": "بمباران شیمیایی شهر سردشت",
+          "title_en": "Chemical Bombing of Sardasht",
+          "description_fa": "بمباران شیمیایی شهر سردشت (۱۳۶۶ ه‍.ش)",
+          "description_en": "Chemical Bombing of Sardasht (1987)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 8,
+          "title_fa": "روز مبارزه با سلاح‌های شیمیایی و میکروبی",
+          "title_en": "Day of Fight Against Chemical and Microbial Weapons",
+          "description_fa": "روز مبارزه با سلاح‌های شیمیایی و میکروبی",
+          "description_en": "Day of Fight Against Chemical and Microbial Weapons",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 10,
+          "title_fa": "روز صنعت و معدن",
+          "title_en": "Industry and Mining Day",
+          "description_fa": "روز صنعت و معدن",
+          "description_en": "Industry and Mining Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 10,
+          "title_fa": "روز دیپلماسی فرهنگی و تعامل با جهان",
+          "title_en": "Cultural Diplomacy and Interaction with the World Day",
+          "description_fa": "روز دیپلماسی فرهنگی و تعامل با جهان",
+          "description_en": "Cultural Diplomacy and Interaction with the World Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 10,
+          "title_fa": "روز آزادسازی شهر مهران",
+          "title_en": "Liberation of Mehran City Day",
+          "description_fa": "روز آزادسازی شهر مهران",
+          "description_en": "Liberation of Mehran City Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 10,
+          "title_fa": "روز بزرگداشت صائب تبریزی",
+          "title_en": "Saib Tabrizi Commemoration Day",
+          "description_fa": "روز بزرگداشت صائب تبریزی",
+          "description_en": "Saib Tabrizi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 10,
+          "title_fa": "یاد روز ورود حضرت امام رضا (ع) به نیشابور",
+          "title_en": "Commemoration of the Day of Imam Reza's (AS) Entry to Neyshabur",
+          "description_fa": "یاد روز ورود حضرت امام رضا (ع) به نیشابور و نقل حدیث سلسلةالذهب",
+          "description_en": "Commemoration of the Day of Imam Reza's (AS) Entry to Neyshabur and Narration of the Hadith of Silsilat al-Dhahab",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 11,
+          "title_fa": "شهادت آیت‌الله صدوقی",
+          "title_en": "Martyrdom of Ayatollah Sadoughi",
+          "description_fa": "شهادت چهارمین شهید محراب، آیت‌الله صدوقی به دست منافقان (۱۳۶۱ ه‍.ش)",
+          "description_en": "Martyrdom of the fourth martyr of the pulpit, Ayatollah Sadoughi by hypocrites (1982)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 12,
+          "title_fa": "حملهٔ ددمنشانهٔ ناوگان آمریکای جنایتکار به هواپیمای مسافربری",
+          "title_en": "Brutal Attack of the Criminal American Fleet on the Passenger Plane",
+          "description_fa": "حملهٔ ددمنشانهٔ ناوگان آمریکای جنایتکار به هواپیمای مسافربری جمهوری اسلامی ایران (۱۳۶۷ ه‍.ش)",
+          "description_en": "Brutal Attack of the Criminal American Fleet on the Passenger Plane of the Islamic Republic of Iran (1988)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 12,
+          "title_fa": "روز افشای حقوق بشر آمریکایی",
+          "title_en": "Day of Exposing American Human Rights",
+          "description_fa": "روز افشای حقوق بشر آمریکایی",
+          "description_en": "Day of Exposing American Human Rights",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 12,
+          "title_fa": "روز بزرگداشت علامه امینی",
+          "title_en": "Allameh Amini Commemoration Day",
+          "description_fa": "روز بزرگداشت علامه امینی (۱۳۴۹ ه‍.ش)",
+          "description_en": "Allameh Amini Commemoration Day (1970)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 12,
+          "title_fa": "روز حمایت از تولید ملی و مبارزه با قاچاق کالا",
+          "title_en": "Day of Support for Domestic Production and Fight Against Smuggling",
+          "description_fa": "روز حمایت از تولید ملی و مبارزه با قاچاق کالا",
+          "description_en": "Day of Support for Domestic Production and Fight Against Smuggling",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 12,
+          "title_fa": "روز خیاط، صنعت نساجی و پوشاک",
+          "title_en": "Tailor, Textile and Clothing Industry Day",
+          "description_fa": "روز خیاط، صنعت نساجی و پوشاک",
+          "description_en": "Tailor, Textile and Clothing Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 14,
+          "title_fa": "روز قلم",
+          "title_en": "Pen Day",
+          "description_fa": "روز قلم",
+          "description_en": "Pen Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 14,
+          "title_fa": "روز شهرداری و دهیاری",
+          "title_en": "Municipality and Dehyari Day",
+          "description_fa": "روز شهرداری و دهیاری",
+          "description_en": "Municipality and Dehyari Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 16,
+          "title_fa": "روز مالیات",
+          "title_en": "Tax Day",
+          "description_fa": "روز مالیات",
+          "description_en": "Tax Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 18,
+          "title_fa": "روز ادبیات کودکان و نوجوانان",
+          "title_en": "Children and Young Adults' Literature Day",
+          "description_fa": "روز ادبیات کودکان و نوجوانان",
+          "description_en": "Children and Young Adults' Literature Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 18,
+          "title_fa": "کشف توطئهٔ آمریکایی در پایگاه هوایی شهید نوژه",
+          "title_en": "Discovery of the American Plot in Shahid Nojeh Air Base",
+          "description_fa": "کشف توطئهٔ آمریکایی در پایگاه هوایی شهید نوژه (کودتای نافرجام نقاب) (۱۳۵۹ ه‍.ش)",
+          "description_en": "Discovery of the American Plot in Shahid Nojeh Air Base (The failed Neqab coup) (1980)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 18,
+          "title_fa": "روز صنعت قیر و آسفالت",
+          "title_en": "Bitumen and Asphalt Industry Day",
+          "description_fa": "روز صنعت قیر و آسفالت",
+          "description_en": "Bitumen and Asphalt Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 21,
+          "title_fa": "روز عفاف و حجاب",
+          "title_en": "Modesty and Hijab Day",
+          "description_fa": "روز عفاف و حجاب",
+          "description_en": "Modesty and Hijab Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 21,
+          "title_fa": "حمله به مسجد گوهرشاد",
+          "title_en": "Attack on Goharshad Mosque",
+          "description_fa": "حمله به مسجد گوهرشاد و کشتار مردم به دست رضاخان (۱۳۱۴ ه‍.ش)",
+          "description_en": "Attack on Goharshad Mosque and massacre of people by Reza Shah (1935)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 22,
+          "title_fa": "روز بزرگداشت خوارزمی",
+          "title_en": "Khwarizmi Commemoration Day",
+          "description_fa": "روز بزرگداشت خوارزمی",
+          "description_en": "Khwarizmi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 22,
+          "title_fa": "روز فناوری اطلاعات",
+          "title_en": "Information Technology Day",
+          "description_fa": "روز فناوری اطلاعات",
+          "description_en": "Information Technology Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 23,
+          "title_fa": "روز گفت‌وگو و تعامل سازنده با جهان",
+          "title_en": "Dialogue and Constructive Interaction with the World Day",
+          "description_fa": "روز گفت‌وگو و تعامل سازنده با جهان",
+          "description_en": "Dialogue and Constructive Interaction with the World Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 23,
+          "title_fa": "گشایش نخستین مجلس خبرگان رهبری",
+          "title_en": "Inauguration of the First Assembly of Experts",
+          "description_fa": "گشایش نخستین مجلس خبرگان رهبری (۱۳۶۲ ه‍.ش)",
+          "description_en": "Inauguration of the First Assembly of Experts (1983)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 25,
+          "title_fa": "روز بهزیستی و تأمین اجتماعی",
+          "title_en": "Welfare and Social Security Day",
+          "description_fa": "روز بهزیستی و تأمین اجتماعی",
+          "description_en": "Welfare and Social Security Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 26,
+          "title_fa": "سالروز تأسیس نهاد شورای نگهبان",
+          "title_en": "Anniversary of the Establishment of the Guardian Council",
+          "description_fa": "سالروز تأسیس نهاد شورای نگهبان (۱۳۵۹ ه‍.ش)",
+          "description_en": "Anniversary of the Establishment of the Guardian Council (1980)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 27,
+          "title_fa": "اعلام پذیرش قطعنامهٔ ۵۹۸ شورای امنیت از سوی ایران",
+          "title_en": "Announcement of Iran's Acceptance of UN Security Council Resolution 598",
+          "description_fa": "اعلام پذیرش قطعنامهٔ ۵۹۸ شورای امنیت از سوی ایران (۱۳۶۷ ه‍.ش)",
+          "description_en": "Announcement of Iran's Acceptance of UN Security Council Resolution 598 (1988)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 30,
+          "title_fa": "روز بزرگداشت آیت‌الله سید ابوالقاسم کاشانی",
+          "title_en": "Ayatollah Seyyed Abolqasem Kashani Commemoration Day",
+          "description_fa": "روز بزرگداشت آیت‌الله سید ابوالقاسم کاشانی",
+          "description_en": "Ayatollah Seyyed Abolqasem Kashani Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 30,
+          "title_fa": "روز خلبان",
+          "title_en": "Pilot Day",
+          "description_fa": "روز خلبان",
+          "description_en": "Pilot Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 4,
+          "title_fa": "روز بزرگداشت شیخ صفی‌الدین اردبیلی",
+          "title_en": "Sheikh Safi al-Din Ardabili Commemoration Day",
+          "description_fa": "روز بزرگداشت شیخ صفی‌الدین اردبیلی",
+          "description_en": "Sheikh Safi al-Din Ardabili Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 5,
+          "title_fa": "سالروز عملیات مرصاد",
+          "title_en": "Anniversary of Mersad Operation",
+          "description_fa": "سالروز عملیات افتخار‌آفرین مرصاد (۱۳۶۷ ه‍.ش)",
+          "description_en": "Anniversary of the honorable Mersad Operation (1988)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 5,
+          "title_fa": "روز اقامهٔ اولین نماز جمعه",
+          "title_en": "Day of the First Friday Prayer",
+          "description_fa": "روز اقامهٔ اولین نماز جمعه با حکم حضرت امام خمینی (ره) در سال ۱۳۵۸",
+          "description_en": "Day of the First Friday Prayer by order of Imam Khomeini in 1979",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 6,
+          "title_fa": "روز کارآفرینی و آموزش‌های فنی‌و‌حرفه‌ای",
+          "title_en": "Entrepreneurship and Technical and Vocational Education Day",
+          "description_fa": "روز کارآفرینی و آموزش‌های فنی‌و‌حرفه‌ای",
+          "description_en": "Entrepreneurship and Technical and Vocational Education Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 8,
+          "title_fa": "روز شعر و ادبیات آیینی",
+          "title_en": "Religious Poetry and Literature Day",
+          "description_fa": "روز شعر و ادبیات آیینی",
+          "description_en": "Religious Poetry and Literature Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 8,
+          "title_fa": "روز بزرگداشت محتشم کاشانی",
+          "title_en": "Mohtasham Kashani Commemoration Day",
+          "description_fa": "روز بزرگداشت محتشم کاشانی",
+          "description_en": "Mohtasham Kashani Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 8,
+          "title_fa": "روز بزرگداشت شیخ شهاب‌الدین سهروردی",
+          "title_en": "Shehab al-Din Suhrawardi Commemoration Day",
+          "description_fa": "روز بزرگداشت شیخ شهاب‌الدین سهروردی (شیخ اشراق)",
+          "description_en": "Shehab al-Din Suhrawardi (Sheikh al-Ishraq) Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 8,
+          "title_fa": "روز زنجان",
+          "title_en": "Zanjan Day",
+          "description_fa": "روز زنجان",
+          "description_en": "Zanjan Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 9,
+          "title_fa": "روز اهدای خون",
+          "title_en": "Blood Donation Day",
+          "description_fa": "روز اهدای خون",
+          "description_en": "Blood Donation Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 11,
+          "title_fa": "شهادت آیت‌الله شیخ فضل‌الله نوری",
+          "title_en": "Martyrdom of Ayatollah Sheikh Fazlollah Nouri",
+          "description_fa": "شهادت آیت‌الله شیخ فضل‌الله نوری (۱۲۸۸ ه‍.ش)",
+          "description_en": "Martyrdom of Ayatollah Sheikh Fazlollah Nouri (1909)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 14,
+          "title_fa": "صدور فرمان مشروطیت",
+          "title_en": "Issuance of the Constitutional Decree",
+          "description_fa": "صدور فرمان مشروطیت (۱۲۸۵ ه‍.ش)",
+          "description_en": "Issuance of the Constitutional Decree (1906)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 14,
+          "title_fa": "روز حقوق بشر اسلامی و کرامت انسانی",
+          "title_en": "Islamic Human Rights and Human Dignity Day",
+          "description_fa": "روز حقوق بشر اسلامی و کرامت انسانی",
+          "description_en": "Islamic Human Rights and Human Dignity Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 15,
+          "title_fa": "سالروز شهادت امیر سرلشکر خلبان عباس بابایی",
+          "title_en": "Anniversary of the Martyrdom of Amir Sepahbod Pilot Abbas Babaei",
+          "description_fa": "سالروز شهادت امیر سرلشکر خلبان عباس بابایی (۱۳۶۶ ه‍.ش)",
+          "description_en": "Anniversary of the Martyrdom of Amir Sepahbod Pilot Abbas Babaei (1987)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 16,
+          "title_fa": "تشکیل جهاد دانشگاهی",
+          "title_en": "Establishment of Academic Jihad",
+          "description_fa": "تشکیل جهاد دانشگاهی (۱۳۵۹ ه‍.ش)",
+          "description_en": "Establishment of Academic Jihad (1980)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 17,
+          "title_fa": "سالروز شهادت محمود صارمی",
+          "title_en": "Anniversary of the Martyrdom of Mahmoud Saremi",
+          "description_fa": "سالروز شهادت محمود صارمی",
+          "description_en": "Anniversary of the Martyrdom of Mahmoud Saremi",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 17,
+          "title_fa": "روز خبرنگار",
+          "title_en": "Journalist Day",
+          "description_fa": "روز خبرنگار",
+          "description_en": "Journalist Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 18,
+          "title_fa": "روز بزرگداشت شهدای مدافع حرم",
+          "title_en": "Defenders of the Holy Shrine Martyrs Commemoration Day",
+          "description_fa": "روز بزرگداشت شهدای مدافع حرم",
+          "description_en": "Defenders of the Holy Shrine Martyrs Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 21,
+          "title_fa": "روز حمایت از صنایع کوچک",
+          "title_en": "Small Industries Support Day",
+          "description_fa": "روز حمایت از صنایع کوچک",
+          "description_en": "Small Industries Support Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 22,
+          "title_fa": "روز تشکل‌ها و مشارکت‌های اجتماعی",
+          "title_en": "Organizations and Social Participations Day",
+          "description_fa": "روز تشکل‌ها و مشارکت‌های اجتماعی",
+          "description_en": "Organizations and Social Participations Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 23,
+          "title_fa": "روز مقاومت اسلامی",
+          "title_en": "Islamic Resistance Day",
+          "description_fa": "روز مقاومت اسلامی",
+          "description_en": "Islamic Resistance Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 26,
+          "title_fa": "آغاز بازگشت آزادگان به میهن اسلامی",
+          "title_en": "Beginning of the Return of Freed Prisoners to the Islamic Homeland",
+          "description_fa": "آغاز بازگشت آزادگان به میهن اسلامی (۱۳۶۹ ه‍.ش)",
+          "description_en": "Beginning of the Return of Freed Prisoners to the Islamic Homeland (1990)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 28,
+          "title_fa": "کودتای آمریکا برای بازگرداندن شاه",
+          "title_en": "American Coup to Return the Shah",
+          "description_fa": "کودتای آمریکا برای بازگرداندن شاه (۱۳۳۲ ه‍.ش)",
+          "description_en": "American Coup to Return the Shah (1953)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 28,
+          "title_fa": "گشایش مجلس خبرگان برای بررسی نهایی قانون اساسی",
+          "title_en": "Inauguration of the Assembly of Experts for the Final Review of the Constitution",
+          "description_fa": "گشایش مجلس خبرگان برای بررسی نهایی قانون اساسی جمهوری اسلامی ایران (۱۳۵۸ ه‍.ش)",
+          "description_en": "Inauguration of the Assembly of Experts for the Final Review of the Constitution of the Islamic Republic of Iran (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 30,
+          "title_fa": "روز بزرگداشت علامهٔ مجلسی",
+          "title_en": "Allameh Majlesi Commemoration Day",
+          "description_fa": "روز بزرگداشت علامهٔ مجلسی",
+          "description_en": "Allameh Majlesi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 31,
+          "title_fa": "روز صنعت دفاعی",
+          "title_en": "Defense Industry Day",
+          "description_fa": "روز صنعت دفاعی",
+          "description_en": "Defense Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 31,
+          "title_fa": "روز عسل",
+          "title_en": "Honey Day",
+          "description_fa": "روز عسل",
+          "description_en": "Honey Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 1,
+          "title_fa": "روز بزرگداشت ابوعلی سینا",
+          "title_en": "Avicenna Commemoration Day",
+          "description_fa": "روز بزرگداشت ابوعلی سینا",
+          "description_en": "Avicenna Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 1,
+          "title_fa": "روز پزشک",
+          "title_en": "Doctor's Day",
+          "description_fa": "روز پزشک",
+          "description_en": "Doctor's Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 1,
+          "title_fa": "روز همدان",
+          "title_en": "Hamedan Day",
+          "description_fa": "روز همدان",
+          "description_en": "Hamedan Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 2,
+          "title_fa": "آغاز هفتهٔ دولت",
+          "title_en": "Beginning of Government Week",
+          "description_fa": "آغاز هفتهٔ دولت",
+          "description_en": "Beginning of Government Week",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 2,
+          "title_fa": "شهادت سید ‌علی اندرزگو",
+          "title_en": "Martyrdom of Seyed Ali Andarzgoo",
+          "description_fa": "شهادت سید ‌علی اندرزگو (در روز ۱۹ ماه مبارک رمضان) (۱۳۵۷ ه‍.ش)",
+          "description_en": "Martyrdom of Seyed Ali Andarzgoo (on the 19th day of the holy month of Ramadan) (1978)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 3,
+          "title_fa": "اِشغال ایران توسط متفقین و فرار رضاخان",
+          "title_en": "Occupation of Iran by the Allies and the Escape of Reza Shah",
+          "description_fa": "اِشغال ایران توسط متفقین و فرار رضاخان (۱۳۲۰ ه‍.ش)",
+          "description_en": "Occupation of Iran by the Allies and the Escape of Reza Shah (1941)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 4,
+          "title_fa": "روز کارمند",
+          "title_en": "Employee Day",
+          "description_fa": "روز کارمند",
+          "description_en": "Employee Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 5,
+          "title_fa": "روز بزرگداشت محمدبن زکریای رازی",
+          "title_en": "Mohammad Zakaria Razi Commemoration Day",
+          "description_fa": "روز بزرگداشت محمدبن زکریای رازی",
+          "description_en": "Mohammad Zakaria Razi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 5,
+          "title_fa": "روز داروسازی",
+          "title_en": "Pharmacy Day",
+          "description_fa": "روز داروسازی",
+          "description_en": "Pharmacy Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 5,
+          "title_fa": "روز کُشتی",
+          "title_en": "Wrestling Day",
+          "description_fa": "روز کُشتی",
+          "description_en": "Wrestling Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 8,
+          "title_fa": "انفجار دفتر نخست‌وزیری و شهادت شهیدان رجایی و باهنر",
+          "title_en": "Explosion of the Prime Minister's Office and the Martyrdom of Martyrs Rajai and Bahonar",
+          "description_fa": "انفجار دفتر نخست‌وزیری به دست منافقان و شهادت مظلومانهٔ شهیدان رجایی و باهنر (۱۳۶۰ ه‍.ش)",
+          "description_en": "Explosion of the Prime Minister's Office by hypocrites and the martyrdom of Martyrs Rajai and Bahonar (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 8,
+          "title_fa": "روز مبارزه با تروریسم",
+          "title_en": "Fight Against Terrorism Day",
+          "description_fa": "روز مبارزه با تروریسم",
+          "description_en": "Fight Against Terrorism Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 10,
+          "title_fa": "سالروز تصویب قانون عملیات بانکی بدون ربا",
+          "title_en": "Anniversary of the Approval of the Usury-Free Banking Operations Law",
+          "description_fa": "سالروز تصویب قانون عملیات بانکی بدون ربا (۱۳۶۲ ه‍.ش)",
+          "description_en": "Anniversary of the Approval of the Usury-Free Banking Operations Law (1983)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 10,
+          "title_fa": "روز بانکداری اسلامی",
+          "title_en": "Islamic Banking Day",
+          "description_fa": "روز بانکداری اسلامی",
+          "description_en": "Islamic Banking Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 10,
+          "title_fa": "روز تشکیل قرارگاه پدافند هوایی حضرت خاتم‌الانبیا",
+          "title_en": "Establishment Day of Khatam al-Anbiya Air Defense Base",
+          "description_fa": "روز تشکیل قرارگاه پدافند هوایی حضرت خاتم‌الانبیا (ص) (۱۳۷۱ ه‍.ش)",
+          "description_en": "Establishment Day of Khatam al-Anbiya Air Defense Base (1992)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 11,
+          "title_fa": "روز صنعت چاپ",
+          "title_en": "Printing Industry Day",
+          "description_fa": "روز صنعت چاپ",
+          "description_en": "Printing Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 12,
+          "title_fa": "سالروز شهادت رئیسعلی دلواری",
+          "title_en": "Anniversary of the Martyrdom of Ra'is Ali Delvari",
+          "description_fa": "سالروز شهادت رئیسعلی دلواری (۱۲۹۴ ه‍.ش)",
+          "description_en": "Anniversary of the Martyrdom of Ra'is Ali Delvari (1915)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 12,
+          "title_fa": "روز مبارزه با استعمار انگلیس",
+          "title_en": "Fight Against British Colonialism Day",
+          "description_fa": "روز مبارزه با استعمار انگلیس",
+          "description_en": "Fight Against British Colonialism Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 12,
+          "title_fa": "روز بهوَرز",
+          "title_en": "Bavarez Day",
+          "description_fa": "روز بهوَرز",
+          "description_en": "Bavarez Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 13,
+          "title_fa": "روز تعاون",
+          "title_en": "Cooperation Day",
+          "description_fa": "روز تعاون",
+          "description_en": "Cooperation Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 13,
+          "title_fa": "روز بزرگداشت ابوریحان بیرونی",
+          "title_en": "Abu Rayhan Biruni Commemoration Day",
+          "description_fa": "روز بزرگداشت ابوریحان بیرونی",
+          "description_en": "Abu Rayhan Biruni Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 13,
+          "title_fa": "روز علوم پایه",
+          "title_en": "Basic Sciences Day",
+          "description_fa": "روز علوم پایه",
+          "description_en": "Basic Sciences Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 13,
+          "title_fa": "روز مردم‌شناسی",
+          "title_en": "Anthropology Day",
+          "description_fa": "روز مردم‌شناسی",
+          "description_en": "Anthropology Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 13,
+          "title_fa": "سالروز زلزله فردوس",
+          "title_en": "Anniversary of the Ferdows Earthquake",
+          "description_fa": "سالروز زلزله فردوس در سال ۱۳۴۷",
+          "description_en": "Anniversary of the Ferdows Earthquake in 1968",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 13,
+          "title_fa": "روز حرکت‌های جهادی و امداد مردمی",
+          "title_en": "Jihadic Movements and Public Aid Day",
+          "description_fa": "روز حرکت‌های جهادی و امداد مردمی",
+          "description_en": "Jihadic Movements and Public Aid Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 14,
+          "title_fa": "شهادت آیت‌الله قدوسی و سرتیپ وحید دستجردی",
+          "title_en": "Martyrdom of Ayatollah Ghodousi and Brigadier General Vahid Dastjerdi",
+          "description_fa": "شهادت آیت‌الله قدوسی و سرتیپ وحید دستجردی (۱۳۶۰ ه‍.ش)",
+          "description_en": "Martyrdom of Ayatollah Ghodousi and Brigadier General Vahid Dastjerdi (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 17,
+          "title_fa": "قیام ۱۷ شهریور",
+          "title_en": "17 Shahrivar Uprising",
+          "description_fa": "قیام ۱۷ شهریور و کشتار جمعی از مردم به‌دست مأموران ستم‌شاهی پهلوی (۱۳۵۷ ه‍.ش)",
+          "description_en": "17 Shahrivar Uprising and the massacre of people by Pahlavi regime agents (1978)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 19,
+          "title_fa": "وفات آیت‌الله طالقانی",
+          "title_en": "Death of Ayatollah Taleghani",
+          "description_fa": "وفات آیت‌الله سیدمحمود طالقانی اولین امام جمعهٔ تهران (۱۳۵۸ ه‍.ش)",
+          "description_en": "Death of Ayatollah Seyyed Mahmoud Taleghani, the first Friday prayer leader of Tehran (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 20,
+          "title_fa": "شهادت آیت‌الله مدنی",
+          "title_en": "Martyrdom of Ayatollah Madani",
+          "description_fa": "شهادت دومین شهید محراب، آیت‌الله مدنی به دست منافقان (۱۳۶۰ ه‍.ش)",
+          "description_en": "Martyrdom of the second martyr of the pulpit, Ayatollah Madani by hypocrites (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 21,
+          "title_fa": "روز سینما",
+          "title_en": "Cinema Day",
+          "description_fa": "روز سینما",
+          "description_en": "Cinema Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 25,
+          "title_fa": "روز خرما",
+          "title_en": "Date Day",
+          "description_fa": "روز خرما",
+          "description_en": "Date Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 25,
+          "title_fa": "روز کفاش، صنعت کفش و چرم",
+          "title_en": "Shoemaker, Footwear and Leather Industry Day",
+          "description_fa": "روز کفاش، صنعت کفش و چرم",
+          "description_en": "Shoemaker, Footwear and Leather Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 27,
+          "title_fa": "روز شعر و ادب فارسی",
+          "title_en": "Persian Poetry and Literature Day",
+          "description_fa": "روز شعر و ادب فارسی",
+          "description_en": "Persian Poetry and Literature Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 27,
+          "title_fa": "روز بزرگداشت استاد سید‌ محمد‌حسین شهریار",
+          "title_en": "Professor Seyyed Mohammad Hossein Behjat Tabrizi (Shahriar) Commemoration Day",
+          "description_fa": "روز بزرگداشت استاد سید‌ محمد‌حسین شهریار",
+          "description_en": "Professor Seyyed Mohammad Hossein Behjat Tabrizi (Shahriar) Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 31,
+          "title_fa": "آغاز جنگ تحمیلی",
+          "title_en": "Beginning of the Imposed War",
+          "description_fa": "آغاز جنگ تحمیلی (۱۳۵۹ ه‍.ش)",
+          "description_en": "Beginning of the Imposed War (1980)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 31,
+          "title_fa": "آغاز هفتهٔ دفاع مقدس",
+          "title_en": "Beginning of the Sacred Defense Week",
+          "description_fa": "آغاز هفتهٔ دفاع مقدس",
+          "description_en": "Beginning of the Sacred Defense Week",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 2,
+          "title_fa": "روز بزرگداشت شهدای منا",
+          "title_en": "Mina Martyrs Commemoration Day",
+          "description_fa": "روز بزرگداشت شهدای منا",
+          "description_en": "Mina Martyrs Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 4,
+          "title_fa": "روز سرباز",
+          "title_en": "Soldier Day",
+          "description_fa": "روز سرباز",
+          "description_en": "Soldier Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 5,
+          "title_fa": "شکست حصر آبادان در عملیات ثامن‌الائمه",
+          "title_en": "Breaking the Siege of Abadan in Thaman al-A'immah Operation",
+          "description_fa": "شکست حصر آبادان در عملیات ثامن‌الائمه (ع) (۱۳۶۰ ه‍.ش)",
+          "description_en": "Breaking the Siege of Abadan in Thaman al-A'immah (AS) Operation (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 5,
+          "title_fa": "روز گردشگری",
+          "title_en": "Tourism Day",
+          "description_fa": "روز گردشگری",
+          "description_en": "Tourism Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 7,
+          "title_fa": "شهادت سرداران اسلام",
+          "title_en": "Martyrdom of Islam's Generals",
+          "description_fa": "شهادت سرداران اسلام: فلاحی، فکوری، نامجو، کلاهدوز و جهان‌آرا (۱۳۶۰ ه‍.ش)",
+          "description_en": "Martyrdom of Islam's Generals: Fallahi, Fakouri, Namjoo, Kolahdooz and Jahangiri (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 7,
+          "title_fa": "روز بزرگداشت فرماندهان شهید دفاع مقدس",
+          "title_en": "Commemoration Day of Martyred Commanders of the Sacred Defense",
+          "description_fa": "روز بزرگداشت فرماندهان شهید دفاع مقدس",
+          "description_en": "Commemoration Day of Martyred Commanders of the Sacred Defense",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 7,
+          "title_fa": "روز آتش‌نشانی و ایمنی",
+          "title_en": "Firefighting and Safety Day",
+          "description_fa": "روز آتش‌نشانی و ایمنی",
+          "description_en": "Firefighting and Safety Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 7,
+          "title_fa": "روز بزرگداشت شمس",
+          "title_en": "Shams Tabrizi Commemoration Day",
+          "description_fa": "روز بزرگداشت شمس",
+          "description_en": "Shams Tabrizi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 8,
+          "title_fa": "روز بزرگداشت مولوی",
+          "title_en": "Molana (Rumi) Commemoration Day",
+          "description_fa": "روز بزرگداشت مولوی",
+          "description_en": "Molana (Rumi) Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 10,
+          "title_fa": "روز نخبگان",
+          "title_en": "Elites Day",
+          "description_fa": "روز نخبگان",
+          "description_en": "Elites Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 13,
+          "title_fa": "هجرت حضرت امام خمینی (ره) از عراق به پاریس",
+          "title_en": "Migration of Imam Khomeini from Iraq to Paris",
+          "description_fa": "هجرت حضرت امام خمینی (ره) از عراق به پاریس (۱۳۵۷ ه‍.ش)",
+          "description_en": "Migration of Imam Khomeini from Iraq to Paris (1978)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 13,
+          "title_fa": "روز نیروی انتظامی",
+          "title_en": "Police Day",
+          "description_fa": "روز نیروی انتظامی",
+          "description_en": "Police Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 14,
+          "title_fa": "روز دامپزشکی",
+          "title_en": "Veterinary Day",
+          "description_fa": "روز دامپزشکی",
+          "description_en": "Veterinary Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 15,
+          "title_fa": "روز روستا و عشایر",
+          "title_en": "Village and Nomads Day",
+          "description_fa": "روز روستا و عشایر",
+          "description_en": "Village and Nomads Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 20,
+          "title_fa": "روز بزرگداشت حافظ",
+          "title_en": "Hafez Commemoration Day",
+          "description_fa": "روز بزرگداشت حافظ",
+          "description_en": "Hafez Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 23,
+          "title_fa": "شهادت آیت‌الله اشرفی اصفهانی",
+          "title_en": "Martyrdom of Ayatollah Ashrafi Isfahani",
+          "description_fa": "شهادت پنجمین شهید محراب، آیت‌الله اشرفی اصفهانی به دست منافقان (۱۳۶۱ ه‍.ش)",
+          "description_en": "Martyrdom of the fifth martyr of the pulpit, Ayatollah Ashrafi Isfahani by hypocrites (1982)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 24,
+          "title_fa": "روز ملی پارالمپیک",
+          "title_en": "National Paralympic Day",
+          "description_fa": "روز ملی پارالمپیک",
+          "description_en": "National Paralympic Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 24,
+          "title_fa": "روز پیوند اولیا و مربیان",
+          "title_en": "Day of Linking Parents and Educators",
+          "description_fa": "روز پیوند اولیا و مربیان",
+          "description_en": "Day of Linking Parents and Educators",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 24,
+          "title_fa": "سالروز واقعهٔ به آتش کشیدن مسجد جامع شهر کرمان",
+          "title_en": "Anniversary of the Burning of the Grand Mosque of Kerman",
+          "description_fa": "سالروز واقعهٔ به آتش کشیدن مسجد جامع شهر کرمان به دست دژخیمان حکومت پهلوی (۱۳۵۷ ه‍.ش)",
+          "description_en": "Anniversary of the Burning of the Grand Mosque of Kerman by the agents of the Pahlavi regime (1978)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 24,
+          "title_fa": "روز صنعت آسانسور و پله‌برقی",
+          "title_en": "Elevator and Escalator Industry Day",
+          "description_fa": "روز صنعت آسانسور و پله‌برقی",
+          "description_en": "Elevator and Escalator Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 25,
+          "title_fa": "روز نسل‌کشی کودکان و زنان فلسطینی",
+          "title_en": "Day of Genocide of Palestinian Children and Women",
+          "description_fa": "روز نسل‌کشی کودکان و زنان فلسطینی",
+          "description_en": "Day of Genocide of Palestinian Children and Women",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 26,
+          "title_fa": "روز تربیت‌بدنی و ورزش",
+          "title_en": "Physical Education and Sports Day",
+          "description_fa": "روز تربیت‌بدنی و ورزش",
+          "description_en": "Physical Education and Sports Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 29,
+          "title_fa": "روز صادرات",
+          "title_en": "Export Day",
+          "description_fa": "روز صادرات",
+          "description_en": "Export Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 1,
+          "title_fa": "شهادت آیت‌الله حاج سید مصطفی خمینی",
+          "title_en": "Martyrdom of Ayatollah Haj Seyyed Mostafa Khomeini",
+          "description_fa": "شهادت مظلومانهٔ آیت‌الله حاج سید مصطفی خمینی (۱۳۵۶ ه‍.ش)",
+          "description_en": "Martyrdom of Ayatollah Haj Seyyed Mostafa Khomeini (1977)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 1,
+          "title_fa": "روز آمار و برنامه‌ریزی",
+          "title_en": "Statistics and Planning Day",
+          "description_fa": "روز آمار و برنامه‌ریزی",
+          "description_en": "Statistics and Planning Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 1,
+          "title_fa": "روز بزرگداشت ابوالفضل بیهقی",
+          "title_en": "Abolfazl Bayhaqi Commemoration Day",
+          "description_fa": "روز بزرگداشت ابوالفضل بیهقی",
+          "description_en": "Abolfazl Bayhaqi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 4,
+          "title_fa": "اعتراض و افشاگری حضرت امام خمینی علیه پذیرش کاپیتولاسیون",
+          "title_en": "Protest and Exposure by Imam Khomeini against the Acceptance of Capitulation",
+          "description_fa": "اعتراض و افشاگری حضرت امام خمینی (ره) علیه پذیرش کاپیتولاسیون (۱۳۴۳ ه‍.ش)",
+          "description_en": "Protest and Exposure by Imam Khomeini against the Acceptance of Capitulation (1964)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 5,
+          "title_fa": "روز زعفران",
+          "title_en": "Saffron Day",
+          "description_fa": "روز زعفران",
+          "description_en": "Saffron Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 7,
+          "title_fa": "روز انار",
+          "title_en": "Pomegranate Day",
+          "description_fa": "روز انار",
+          "description_en": "Pomegranate Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 8,
+          "title_fa": "شهادت محمدحسین فهمیده",
+          "title_en": "Martyrdom of Mohammad Hossein Fahmideh",
+          "description_fa": "شهادت محمدحسین فهمیده (بسیجی ۱۳ ساله) (۱۳۵۹ ه‍.ش)",
+          "description_en": "Martyrdom of Mohammad Hossein Fahmideh (13-year-old Basij member) (1980)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 8,
+          "title_fa": "روز نوجوان و بسیج دانش‌آموزی",
+          "title_en": "Youth and Student Basij Day",
+          "description_fa": "روز نوجوان و بسیج دانش‌آموزی",
+          "description_en": "Youth and Student Basij Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 8,
+          "title_fa": "روز پدافند غیرعامل",
+          "title_en": "Passive Defense Day",
+          "description_fa": "روز پدافند غیرعامل",
+          "description_en": "Passive Defense Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 8,
+          "title_fa": "روز محیط‌بان",
+          "title_en": "Environmental Ranger Day",
+          "description_fa": "روز محیط‌بان",
+          "description_en": "Environmental Ranger Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 10,
+          "title_fa": "شهادت آیت‌الله قاضی طباطبایی",
+          "title_en": "Martyrdom of Ayatollah Qazi Tabatabaei",
+          "description_fa": "شهادت اولین شهید محراب، آیت‌الله قاضی طباطبایی به دست منافقان (۱۳۵۸ ه‍.ش)",
+          "description_en": "Martyrdom of the first martyr of the pulpit, Ayatollah Qazi Tabatabaei by hypocrites (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 13,
+          "title_fa": "تسخیر لانهٔ جاسوسی آمریکا",
+          "title_en": "Seizure of the US Den of Espionage",
+          "description_fa": "تسخیر لانهٔ جاسوسی آمریکا به دست دانشجویان پیرو خط حضرت امام (۱۳۵۸ ه‍.ش)",
+          "description_en": "Seizure of the US Den of Espionage by students following the line of Imam (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 13,
+          "title_fa": "روز ملی مبارزه با استکبار جهانی",
+          "title_en": "National Day of Fight Against Global Arrogance",
+          "description_fa": "روز ملی مبارزه با استکبار جهانی",
+          "description_en": "National Day of Fight Against Global Arrogance",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 13,
+          "title_fa": "روز دانش‌آموز",
+          "title_en": "Student Day",
+          "description_fa": "روز دانش‌آموز",
+          "description_en": "Student Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 13,
+          "title_fa": "تبعید حضرت امام خمینی (ره) از ایران به ترکیه",
+          "title_en": "Exile of Imam Khomeini from Iran to Turkey",
+          "description_fa": "تبعید حضرت امام خمینی (ره) از ایران به ترکیه (۱۳۴۳ ه‍.ش)",
+          "description_en": "Exile of Imam Khomeini from Iran to Turkey (1964)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 14,
+          "title_fa": "روز فرهنگ عمومی",
+          "title_en": "Public Culture Day",
+          "description_fa": "روز فرهنگ عمومی",
+          "description_en": "Public Culture Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 14,
+          "title_fa": "روز مازندران",
+          "title_en": "Mazandaran Day",
+          "description_fa": "روز مازندران",
+          "description_en": "Mazandaran Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 18,
+          "title_fa": "روز کیفیت",
+          "title_en": "Quality Day",
+          "description_fa": "روز کیفیت",
+          "description_en": "Quality Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 24,
+          "title_fa": "روز کتاب، کتاب‌خوانی و کتابدار",
+          "title_en": "Book, Reading and Librarian Day",
+          "description_fa": "روز کتاب، کتاب‌خوانی و کتابدار",
+          "description_en": "Book, Reading and Librarian Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 24,
+          "title_fa": "روز بزرگداشت آیت‌الله علامه سید محمّدحسین طباطبایی",
+          "title_en": "Ayatollah Allameh Seyyed Mohammad Hossein Tabatabai Commemoration Day",
+          "description_fa": "روز بزرگداشت آیت‌الله علامه سید محمّدحسین طباطبایی (۱۳۶۰ ه‍.ش)",
+          "description_en": "Ayatollah Allameh Seyyed Mohammad Hossein Tabatabai Commemoration Day (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 25,
+          "title_fa": "روز اصفهان",
+          "title_en": "Isfahan Day",
+          "description_fa": "روز اصفهان",
+          "description_en": "Isfahan Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 25,
+          "title_fa": "روز صنعت نوشت‌افزار",
+          "title_en": "Stationery Industry Day",
+          "description_fa": "روز صنعت نوشت‌افزار",
+          "description_en": "Stationery Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 26,
+          "title_fa": "سالروز آزادسازی سوسنگرد",
+          "title_en": "Anniversary of the Liberation of Susangerd",
+          "description_fa": "سالروز آزادسازی سوسنگرد",
+          "description_en": "Anniversary of the Liberation of Susangerd",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 30,
+          "title_fa": "روز قهرمان ملی",
+          "title_en": "National Hero Day",
+          "description_fa": "روز قهرمان ملی",
+          "description_en": "National Hero Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 30,
+          "title_fa": "روز بزرگداشت ابونصر فارابی",
+          "title_en": "Abu Nasr Farabi Commemoration Day",
+          "description_fa": "روز بزرگداشت ابونصر فارابی",
+          "description_en": "Abu Nasr Farabi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 30,
+          "title_fa": "روز حکمت و فلسفه",
+          "title_en": "Wisdom and Philosophy Day",
+          "description_fa": "روز حکمت و فلسفه",
+          "description_en": "Wisdom and Philosophy Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 1,
+          "title_fa": "روز بهره‌وری و بهینه‌سازی مصرف",
+          "title_en": "Productivity and Consumption Optimization Day",
+          "description_fa": "روز بهره‌وری و بهینه‌سازی مصرف",
+          "description_en": "Productivity and Consumption Optimization Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 1,
+          "title_fa": "روز صنعت سرب و روی",
+          "title_en": "Lead and Zinc Industry Day",
+          "description_fa": "روز صنعت سرب و روی",
+          "description_en": "Lead and Zinc Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 3,
+          "title_fa": "فتح خرمشهر در عملیات بیت‌المقدس",
+          "title_en": "Liberation of Khorramshahr in Beit ol-Moqaddas Operation",
+          "description_fa": "فتح خرمشهر در عملیات بیت‌المقدس (۱۳۶۱ ه‍.ش) و روز مقاومت، ایثار و پیروزی",
+          "description_en": "Liberation of Khorramshahr in Beit ol-Moqaddas Operation (1982) and Day of Resistance, Sacrifice and Victory",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 4,
+          "title_fa": "روز مقاومت و پایداری",
+          "title_en": "Resistance and Stability Day",
+          "description_fa": "روز مقاومت و پایداری",
+          "description_en": "Resistance and Stability Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 4,
+          "title_fa": "روز دزفول",
+          "title_en": "Dezful Day",
+          "description_fa": "روز دزفول",
+          "description_en": "Dezful Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 5,
+          "title_fa": "تشکیل بسیج مستضعفان",
+          "title_en": "Establishment of Basij of the Oppressed",
+          "description_fa": "تشکیل بسیج مستضعفان به فرمان حضرت امام خمینی (ره) (۱۳۵۸ ه‍.ش)",
+          "description_en": "Establishment of Basij of the Oppressed by order of Imam Khomeini (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 5,
+          "title_fa": "روز بسیج مستضعفان",
+          "title_en": "Basij of the Oppressed Day",
+          "description_fa": "روز بسیج مستضعفان",
+          "description_en": "Basij of the Oppressed Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 5,
+          "title_fa": "سالروز قیام مردم گرگان",
+          "title_en": "Anniversary of the Uprising of the People of Gorgan",
+          "description_fa": "سالروز قیام مردم گرگان (۱۳۵۷ ه‍.ش)",
+          "description_en": "Anniversary of the Uprising of the People of Gorgan (1978)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 7,
+          "title_fa": "روز نیروی دریایی",
+          "title_en": "Navy Day",
+          "description_fa": "روز نیروی دریایی",
+          "description_en": "Navy Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 7,
+          "title_fa": "روز نوآوری و فناوری ساخت ایران",
+          "title_en": "Iranian Innovation and Construction Technology Day",
+          "description_fa": "روز نوآوری و فناوری ساخت ایران",
+          "description_en": "Iranian Innovation and Construction Technology Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 9,
+          "title_fa": "روز بزرگداشت شیخ مفید",
+          "title_en": "Sheikh Mofid Commemoration Day",
+          "description_fa": "روز بزرگداشت شیخ مفید",
+          "description_en": "Sheikh Mofid Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 10,
+          "title_fa": "شهادت آیت‌الله مدرس",
+          "title_en": "Martyrdom of Ayatollah Modarres",
+          "description_fa": "شهادت آیت‌الله سید حسن مدرس (۱۳۱۶ ه‍.ش) و روز مجلس",
+          "description_en": "Martyrdom of Ayatollah Seyyed Hassan Modarres (1937) and Parliament Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 11,
+          "title_fa": "شهادت میرزا‌ کوچک‌خان جنگلی",
+          "title_en": "Martyrdom of Mirza Kuchik Khan Jangali",
+          "description_fa": "شهادت میرزا‌ کوچک‌خان جنگلی (۱۳۰۰ ه‍.ش)",
+          "description_en": "Martyrdom of Mirza Kuchik Khan Jangali (1921)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 12,
+          "title_fa": "تصویب قانون اساسی جمهوری اسلامی ایران",
+          "title_en": "Approval of the Constitution of the Islamic Republic of Iran",
+          "description_fa": "تصویب قانون اساسی جمهوری اسلامی ایران (۱۳۵۸ ه‍.ش)",
+          "description_en": "Approval of the Constitution of the Islamic Republic of Iran (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 12,
+          "title_fa": "روز قانون اساسی جمهوری اسلامی ایران",
+          "title_en": "Constitution of the Islamic Republic of Iran Day",
+          "description_fa": "روز قانون اساسی جمهوری اسلامی ایران",
+          "description_en": "Constitution of the Islamic Republic of Iran Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 13,
+          "title_fa": "روز بیمه",
+          "title_en": "Insurance Day",
+          "description_fa": "روز بیمه",
+          "description_en": "Insurance Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 15,
+          "title_fa": "روز حسابدار",
+          "title_en": "Accountant Day",
+          "description_fa": "روز حسابدار",
+          "description_en": "Accountant Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 16,
+          "title_fa": "روز دانشجو",
+          "title_en": "Student Day (University)",
+          "description_fa": "روز دانشجو",
+          "description_en": "Student Day (University)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 18,
+          "title_fa": "معرفی عراق به عنوان مسئول و آغازگر جنگ",
+          "title_en": "Introduction of Iraq as Responsible for Initiating the War",
+          "description_fa": "معرفی عراق به عنوان مسئول و آغازگر جنگ از سوی سازمان ملل (۱۳۷۰ ه‍.ش)",
+          "description_en": "Introduction of Iraq as Responsible for Initiating the War by the United Nations (1991)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 18,
+          "title_fa": "روز سد و نیروگاه برق‌آبی",
+          "title_en": "Dam and Hydroelectric Power Plant Day",
+          "description_fa": "روز سد و نیروگاه برق‌آبی",
+          "description_en": "Dam and Hydroelectric Power Plant Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 19,
+          "title_fa": "تشکیل شورای عالی انقلاب فرهنگی",
+          "title_en": "Establishment of the Supreme Council of the Cultural Revolution",
+          "description_fa": "تشکیل شورای عالی انقلاب فرهنگی به فرمان حضرت امام خمینی (ره) (۱۳۶۳ ه‍.ش)",
+          "description_en": "Establishment of the Supreme Council of the Cultural Revolution by order of Imam Khomeini (1984)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 20,
+          "title_fa": "شهادت آیت‌الله دستغیب",
+          "title_en": "Martyrdom of Ayatollah Dastgheib",
+          "description_fa": "شهادت سومین شهید محراب، آیت‌الله دستغیب به دست منافقان (۱۳۶۰ ه‍.ش)",
+          "description_en": "Martyrdom of the third martyr of the pulpit, Ayatollah Dastgheib by hypocrites (1981)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 22,
+          "title_fa": "روز صنعت مس",
+          "title_en": "Copper Industry Day",
+          "description_fa": "روز صنعت مس",
+          "description_en": "Copper Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 25,
+          "title_fa": "روز پژوهش",
+          "title_en": "Research Day",
+          "description_fa": "روز پژوهش",
+          "description_en": "Research Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 26,
+          "title_fa": "روز حمل‌و‌نقل و رانندگان",
+          "title_en": "Transportation and Drivers Day",
+          "description_fa": "روز حمل‌و‌نقل و رانندگان",
+          "description_en": "Transportation and Drivers Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 27,
+          "title_fa": "شهادت آیت‌الله دکتر محمد مفتح",
+          "title_en": "Martyrdom of Ayatollah Dr. Mohammad Mofatteh",
+          "description_fa": "شهادت آیت‌الله دکتر محمد مفتح (۱۳۵۸ ه‍.ش)",
+          "description_en": "Martyrdom of Ayatollah Dr. Mohammad Mofatteh (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 27,
+          "title_fa": "روز وحدت حوزه و دانشگاه",
+          "title_en": "Day of Unity between Seminary and University",
+          "description_fa": "روز وحدت حوزه و دانشگاه",
+          "description_en": "Day of Unity between Seminary and University",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 27,
+          "title_fa": "روز جهان عاری از خشونت و افراطی‌گری",
+          "title_en": "World Free of Violence and Extremism Day",
+          "description_fa": "روز جهان عاری از خشونت و افراطی‌گری",
+          "description_en": "World Free of Violence and Extremism Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 29,
+          "title_fa": "روز تجلیل از شهید تندگویان",
+          "title_en": "Day of Honoring Martyr Tandgovian",
+          "description_fa": "روز تجلیل از شهید تندگویان",
+          "description_en": "Day of Honoring Martyr Tandgovian",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 30,
+          "title_fa": "شب یلدا (چله)",
+          "title_en": "Yalda Night (Chelleh)",
+          "description_fa": "شب یلدا (چله)",
+          "description_en": "Yalda Night (Chelleh)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 30,
+          "title_fa": "ترویج فرهنگ میهمانی و پیوند با خویشان",
+          "title_en": "Promoting the Culture of Hospitality and Bonding with Relatives",
+          "description_fa": "ترویج فرهنگ میهمانی و پیوند با خویشان",
+          "description_en": "Promoting the Culture of Hospitality and Bonding with Relatives",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 1,
+          "title_fa": "روز آرایشگر",
+          "title_en": "Hairstylist Day",
+          "description_fa": "روز آرایشگر",
+          "description_en": "Hairstylist Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 3,
+          "title_fa": "روز ثبت احوال",
+          "title_en": "Civil Registration Day",
+          "description_fa": "روز ثبت احوال",
+          "description_en": "Civil Registration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 4,
+          "title_fa": "روز بزرگداشت رودکی",
+          "title_en": "Rudaki Commemoration Day",
+          "description_fa": "روز بزرگداشت رودکی",
+          "description_en": "Rudaki Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 5,
+          "title_fa": "روز ایمنی در برابر زلزله و کاهش اثرات بلایای طبیعی",
+          "title_en": "Earthquake Safety and Natural Disaster Risk Reduction Day",
+          "description_fa": "روز ایمنی در برابر زلزله و کاهش اثرات بلایای طبیعی",
+          "description_en": "Earthquake Safety and Natural Disaster Risk Reduction Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 6,
+          "title_fa": "روز دفاتر اسناد رسمی",
+          "title_en": "Notary Public Offices Day",
+          "description_fa": "روز دفاتر اسناد رسمی",
+          "description_en": "Notary Public Offices Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 7,
+          "title_fa": "سالروز تشکیل نهضت سوادآموزی",
+          "title_en": "Anniversary of the Establishment of the Literacy Movement",
+          "description_fa": "سالروز تشکیل نهضت سوادآموزی به فرمان حضرت امام خمینی (ره) (۱۳۵۸ ه‍.ش)",
+          "description_en": "Anniversary of the Establishment of the Literacy Movement by order of Imam Khomeini (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 7,
+          "title_fa": "شهادت آیت‌الله حسین غفاری",
+          "title_en": "Martyrdom of Ayatollah Hossein Ghaffari",
+          "description_fa": "شهادت آیت‌الله حسین غفاری به دست مأموران ستم‌شاهی پهلوی (۱۳۵۳ ه‍.ش)",
+          "description_en": "Martyrdom of Ayatollah Hossein Ghaffari by Pahlavi regime agents (1974)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 7,
+          "title_fa": "روز جهانی حماسهٔ فلسطین",
+          "title_en": "World Palestine Epic Day",
+          "description_fa": "روز جهانی حماسهٔ فلسطین",
+          "description_en": "World Palestine Epic Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 7,
+          "title_fa": "طوفان الاقصی",
+          "title_en": "Al-Aqsa Storm",
+          "description_fa": "طوفان الاقصی",
+          "description_en": "Al-Aqsa Storm",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 8,
+          "title_fa": "روز صنعت پتروشیمی",
+          "title_en": "Petrochemical Industry Day",
+          "description_fa": "روز صنعت پتروشیمی",
+          "description_en": "Petrochemical Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 8,
+          "title_fa": "روز صنعت سیمان",
+          "title_en": "Cement Industry Day",
+          "description_fa": "روز صنعت سیمان",
+          "description_en": "Cement Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 9,
+          "title_fa": "روز بصیرت و میثاق امت با ولایت",
+          "title_en": "Day of Insight and the Nation's Covenant with the Leadership",
+          "description_fa": "روز بصیرت و میثاق امت با ولایت",
+          "description_en": "Day of Insight and the Nation's Covenant with the Leadership",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 10,
+          "title_fa": "روز بزرگداشت علامه مصباح یزدی",
+          "title_en": "Allameh Mesbah Yazdi Commemoration Day",
+          "description_fa": "روز بزرگداشت علامه مصباح یزدی",
+          "description_en": "Allameh Mesbah Yazdi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 10,
+          "title_fa": "روز علوم انسانی اسلامی",
+          "title_en": "Islamic Human Sciences Day",
+          "description_fa": "روز علوم انسانی اسلامی",
+          "description_en": "Islamic Human Sciences Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 12,
+          "title_fa": "روز بزرگداشت علامه مصباح یزدی",
+          "title_en": "Allameh Mesbah Yazdi Commemoration Day",
+          "description_fa": "روز بزرگداشت علامه مصباح یزدی",
+          "description_en": "Allameh Mesbah Yazdi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 12,
+          "title_fa": "روز علوم انسانی اسلامی",
+          "title_en": "Islamic Human Sciences Day",
+          "description_fa": "روز علوم انسانی اسلامی",
+          "description_en": "Islamic Human Sciences Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 13,
+          "title_fa": "روز جهانی مقاومت",
+          "title_en": "World Resistance Day",
+          "description_fa": "روز جهانی مقاومت",
+          "description_en": "World Resistance Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 13,
+          "title_fa": "شهادت سردار سپهبد قاسم سلیمانی",
+          "title_en": "Martyrdom of Major General Qasem Soleimani",
+          "description_fa": "شهادت الگوی اخلاص و عمل سردار سپهبد قاسم سلیمانی به دست استکبار جهانی",
+          "description_en": "Martyrdom of the model of sincerity and action, Major General Qasem Soleimani by global arrogance",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 13,
+          "title_fa": "ابلاغ پیام تاریخی حضرت امام خمینی به گورباچف",
+          "title_en": "Conveying the Historic Message of Imam Khomeini to Gorbachev",
+          "description_fa": "ابلاغ پیام تاریخی حضرت امام خمینی (ره) به گورباچف رهبر شوروی سابق (۱۳۶۷ ه‍.ش)",
+          "description_en": "Conveying the Historic Message of Imam Khomeini to Gorbachev, the former leader of the Soviet Union (1988)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 16,
+          "title_fa": "شهادت سیدحسین علم‌الهدی و همرزمان وی",
+          "title_en": "Martyrdom of Seyed Hossein Almohaddas and his comrades",
+          "description_fa": "شهادت سیدحسین علم‌الهدی و همرزمان وی در هویزه",
+          "description_en": "Martyrdom of Seyed Hossein Almohaddas and his comrades in Hoveyzeh",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 16,
+          "title_fa": "روز شهدای دانشجو",
+          "title_en": "Student Martyrs Day",
+          "description_fa": "روز شهدای دانشجو",
+          "description_en": "Student Martyrs Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 17,
+          "title_fa": "اجرای طرح استعماری حذف حجاب",
+          "title_en": "Implementation of the Colonial Plan to Remove Hijab",
+          "description_fa": "اجرای طرح استعماری حذف حجاب (کشف حجاب) به دست رضاخان (۱۳۱۴ ه‍.ش)",
+          "description_en": "Implementation of the Colonial Plan to Remove Hijab (Unveiling) by Reza Shah (1935)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 17,
+          "title_fa": "روز بزرگداشت خواجوی کرمانی",
+          "title_en": "Khajoo Kermani Commemoration Day",
+          "description_fa": "روز بزرگداشت خواجوی کرمانی",
+          "description_en": "Khajoo Kermani Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 17,
+          "title_fa": "روز کرمان",
+          "title_en": "Kerman Day",
+          "description_fa": "روز کرمان",
+          "description_en": "Kerman Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 19,
+          "title_fa": "قیام مردم قم",
+          "title_en": "Uprising of the People of Qom",
+          "description_fa": "قیام خونین مردم قم (۱۳۵۶ ه‍.ش)",
+          "description_en": "The bloody uprising of the people of Qom (1977)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 20,
+          "title_fa": "شهادت امیرکبیر",
+          "title_en": "Martyrdom of Amir Kabir",
+          "description_fa": "شهادت میرزا تقی‌خان امیرکبیر (۱۲۳۰ ه‍.ش)",
+          "description_en": "Martyrdom of Mirza Taghi Khan Amir Kabir (1851)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 20,
+          "title_fa": "روز قناد، صنعت شیرینی و شکلات",
+          "title_en": "Confectioner, Pastry and Chocolate Industry Day",
+          "description_fa": "روز قناد، صنعت شیرینی و شکلات",
+          "description_en": "Confectioner, Pastry and Chocolate Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 22,
+          "title_fa": "تشکیل شورای انقلاب",
+          "title_en": "Formation of the Revolutionary Council",
+          "description_fa": "تشکیل شورای انقلاب به فرمان حضرت امام خمینی (ره) (۱۳۵۷ ه‍.ش)",
+          "description_en": "Formation of the Revolutionary Council by order of Imam Khomeini (1978)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 25,
+          "title_fa": "روز تاریخ‌نگاری انقلاب اسلامی",
+          "title_en": "Islamic Revolution Historiography Day",
+          "description_fa": "روز تاریخ‌نگاری انقلاب اسلامی",
+          "description_en": "Islamic Revolution Historiography Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 26,
+          "title_fa": "فرار شاه معدوم",
+          "title_en": "Flight of the Deposed Shah",
+          "description_fa": "فرار شاه معدوم (۱۳۵۷ ه‍.ش)",
+          "description_en": "Flight of the Deposed Shah (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 27,
+          "title_fa": "شهادت نواب صفوی و یارانش",
+          "title_en": "Martyrdom of Navvab Safavi and his companions",
+          "description_fa": "شهادت نواب صفوی، طهماسبی، برادران واحدی و ذوالقدر از فدائیان اسلام (۱۳۳۴ ه‍.ش)",
+          "description_en": "Martyrdom of Navvab Safavi, Tahmasebi, Vahedi brothers and Zolghadr from the Fada'iyan-e Islam (1955)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 29,
+          "title_fa": "روز معاینه فنی خودرو",
+          "title_en": "Vehicle Technical Inspection Day",
+          "description_fa": "روز معاینه فنی خودرو",
+          "description_en": "Vehicle Technical Inspection Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 1,
+          "title_fa": "روز بزرگداشت خاقانی شروانی",
+          "title_en": "Khaqani Shirvani Commemoration Day",
+          "description_fa": "روز بزرگداشت خاقانی شروانی",
+          "description_en": "Khaqani Shirvani Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 1,
+          "title_fa": "روز چهارمحال و بختیاری",
+          "title_en": "Chaharmahal and Bakhtiari Day",
+          "description_fa": "روز چهارمحال و بختیاری",
+          "description_en": "Chaharmahal and Bakhtiari Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 6,
+          "title_fa": "سالروز حماسهٔ مردم آمل",
+          "title_en": "Anniversary of the Epic of the People of Amol",
+          "description_fa": "سالروز حماسهٔ مردم آمل",
+          "description_en": "Anniversary of the Epic of the People of Amol",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 6,
+          "title_fa": "روز بزرگداشت صفی‌الدین اُرمَوی",
+          "title_en": "Safi al-Din Ormavi Commemoration Day",
+          "description_fa": "روز بزرگداشت صفی‌الدین اُرمَوی",
+          "description_en": "Safi al-Din Ormavi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 6,
+          "title_fa": "روز آواها و نواهای ایرانی",
+          "title_en": "Iranian Sounds and Melodies Day",
+          "description_fa": "روز آواها و نواهای ایرانی",
+          "description_en": "Iranian Sounds and Melodies Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 11,
+          "title_fa": "روز ویراستار",
+          "title_en": "Editor Day",
+          "description_fa": "روز ویراستار",
+          "description_en": "Editor Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 12,
+          "title_fa": "سالروز بازگشت حضرت امام خمینی به ایران",
+          "title_en": "Anniversary of the Return of Imam Khomeini to Iran",
+          "description_fa": "سالروز بازگشت حضرت امام خمینی (ره) به ایران و آغاز دههٔ مبارک فجر انقلاب اسلامی",
+          "description_en": "Anniversary of the Return of Imam Khomeini to Iran and the beginning of the blessed Fajr decade of the Islamic Revolution",
+          "is_holiday": false,
+          "priority": 2
+        },
+        {
+          "month": 11,
+          "day": 14,
+          "title_fa": "روز فناوری فضایی",
+          "title_en": "Space Technology Day",
+          "description_fa": "روز فناوری فضایی",
+          "description_en": "Space Technology Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 19,
+          "title_fa": "روز نیروی هوایی",
+          "title_en": "Air Force Day",
+          "description_fa": "روز نیروی هوایی",
+          "description_en": "Air Force Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 21,
+          "title_fa": "شکسته شدن حکومت‌نظامی",
+          "title_en": "Breaking of Martial Law",
+          "description_fa": "شکسته شدن حکومت‌نظامی به فرمان حضرت امام خمینی (ره) (۱۳۵۷ ه‍.ش)",
+          "description_en": "Breaking of Martial Law by order of Imam Khomeini (1978)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 22,
+          "title_fa": "پیروزی انقلاب اسلامی",
+          "title_en": "Victory of the Islamic Revolution",
+          "description_fa": "پیروزی انقلاب اسلامی ایران و سقوط نظام شاهنشاهی (۱۳۵۷ ه‍.ش)",
+          "description_en": "Victory of the Islamic Revolution of Iran and the fall of the monarchical system (1979)",
+          "is_holiday": true,
+          "priority": 1
+        },
+        {
+          "month": 11,
+          "day": 25,
+          "title_fa": "صدور حکم تاریخی حضرت امام خمینی",
+          "title_en": "Issuance of the Historic Verdict by Imam Khomeini",
+          "description_fa": "صدور حکم تاریخی حضرت امام خمینی (ره) مبنی بر ارتداد سلمان‌رشدی نویسندهٔ خائن کتاب آیات شیطانی (۱۳۶۷ ه‍.ش)",
+          "description_en": "Issuance of the Historic Verdict by Imam Khomeini regarding the apostasy of Salman Rushdie, the author of the treacherous book The Satanic Verses (1988)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 29,
+          "title_fa": "قیام مردم تبریز",
+          "title_en": "Uprising of the People of Tabriz",
+          "description_fa": "قیام مردم تبریز به مناسبت چهلمین روز شهادت شهدای قم (۱۳۵۶ ه‍.ش)",
+          "description_en": "Uprising of the People of Tabriz on the occasion of the 40th day of the martyrdom of the martyrs of Qom (1977)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 29,
+          "title_fa": "روز اقتصاد مقاومتی و کارآفرینی",
+          "title_en": "Resistance Economy and Entrepreneurship Day",
+          "description_fa": "روز اقتصاد مقاومتی و کارآفرینی",
+          "description_en": "Resistance Economy and Entrepreneurship Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 3,
+          "title_fa": "کودتای انگلیسی رضاخان",
+          "title_en": "British Coup of Reza Khan",
+          "description_fa": "کودتای انگلیسی رضاخان (۱۲۹۹ ه‍.ش)",
+          "description_en": "British Coup of Reza Khan (1920)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 5,
+          "title_fa": "روز بزرگداشت خواجه‌نصیرالدین طوسی",
+          "title_en": "Khajeh Nasir al-Din Tusi Commemoration Day",
+          "description_fa": "روز بزرگداشت خواجه‌نصیرالدین طوسی",
+          "description_en": "Khajeh Nasir al-Din Tusi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 5,
+          "title_fa": "روز مهندسی",
+          "title_en": "Engineering Day",
+          "description_fa": "روز مهندسی",
+          "description_en": "Engineering Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 8,
+          "title_fa": "روز امور تربیتی و تربیت اسلامی",
+          "title_en": "Educational Affairs and Islamic Upbringing Day",
+          "description_fa": "روز امور تربیتی و تربیت اسلامی",
+          "description_en": "Educational Affairs and Islamic Upbringing Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 8,
+          "title_fa": "روز بزرگداشت حکیم حاج ملاهادی سبزواری",
+          "title_en": "Hakim Haj Molla Hadi Sabzevari Commemoration Day",
+          "description_fa": "روز بزرگداشت حکیم حاج ملاهادی سبزواری",
+          "description_en": "Hakim Haj Molla Hadi Sabzevari Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 8,
+          "title_fa": "روز حمایت از بیماران نادر",
+          "title_en": "Day of Support for Patients with Rare Diseases",
+          "description_fa": "روز حمایت از بیماران نادر",
+          "description_en": "Day of Support for Patients with Rare Diseases",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 9,
+          "title_fa": "روز حمایت از حقوق مصرف‌کنندگان",
+          "title_en": "Consumer Rights Protection Day",
+          "description_fa": "روز حمایت از حقوق مصرف‌کنندگان",
+          "description_en": "Consumer Rights Protection Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 10,
+          "title_fa": "روز بازاریاب و مدیر فروش",
+          "title_en": "Marketer and Sales Manager Day",
+          "description_fa": "روز بازاریاب و مدیر فروش",
+          "description_en": "Marketer and Sales Manager Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 14,
+          "title_fa": "روز احسان و نیکوکاری",
+          "title_en": "Benevolence and Charity Day",
+          "description_fa": "روز احسان و نیکوکاری",
+          "description_en": "Benevolence and Charity Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 14,
+          "title_fa": "روز ترویج فرهنگ قرض‌الحسنه",
+          "title_en": "Day of Promoting the Culture of Qard al-Hasan",
+          "description_fa": "روز ترویج فرهنگ قرض‌الحسنه",
+          "description_en": "Day of Promoting the Culture of Qard al-Hasan",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 15,
+          "title_fa": "روز درختکاری",
+          "title_en": "Tree Planting Day",
+          "description_fa": "روز درختکاری",
+          "description_en": "Tree Planting Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 15,
+          "title_fa": "روز آموزش همگانی حفظ محیط زیست",
+          "title_en": "Public Environmental Protection Education Day",
+          "description_fa": "روز آموزش همگانی حفظ محیط زیست",
+          "description_en": "Public Environmental Protection Education Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 16,
+          "title_fa": "روز کارشناس و متخصص تغذیه",
+          "title_en": "Nutritionist and Dietitian Day",
+          "description_fa": "روز کارشناس و متخصص تغذیه",
+          "description_en": "Nutritionist and Dietitian Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 18,
+          "title_fa": "روز بزرگداشت سید ‌جمال‌الدین اسدآبادی",
+          "title_en": "Seyyed Jamal al-Din Asadabadi Commemoration Day",
+          "description_fa": "روز بزرگداشت سید ‌جمال‌الدین اسدآبادی",
+          "description_en": "Seyyed Jamal al-Din Asadabadi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 18,
+          "title_fa": "سالروز تأسیس کانون‌های فرهنگی‌و‌هنری مساجد کشور",
+          "title_en": "Anniversary of the Establishment of Cultural and Artistic Centers of Mosques in the Country",
+          "description_fa": "سالروز تأسیس کانون‌های فرهنگی‌و‌هنری مساجد کشور",
+          "description_en": "Anniversary of the Establishment of Cultural and Artistic Centers of Mosques in the Country",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 18,
+          "title_fa": "روز بوشهر",
+          "title_en": "Bushehr Day",
+          "description_fa": "روز بوشهر",
+          "description_en": "Bushehr Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 20,
+          "title_fa": "روز راهیان نور",
+          "title_en": "Rahian-e Noor Day",
+          "description_fa": "روز راهیان نور",
+          "description_en": "Rahian-e Noor Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 21,
+          "title_fa": "روز بزرگداشت نظامی گنجوی",
+          "title_en": "Nezami Ganjavi Commemoration Day",
+          "description_fa": "روز بزرگداشت نظامی گنجوی",
+          "description_en": "Nezami Ganjavi Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 21,
+          "title_fa": "روز خادمان آرامستان",
+          "title_en": "Cemetery Servants Day",
+          "description_fa": "روز خادمان آرامستان",
+          "description_en": "Cemetery Servants Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 22,
+          "title_fa": "سالروز صدور فرمان حضرت امام خمینی مبنی بر تأسیس بنیاد شهید",
+          "title_en": "Anniversary of the Issuance of Imam Khomeini's Order for the Establishment of the Martyr Foundation",
+          "description_fa": "سالروز صدور فرمان حضرت امام خمینی (ره)، مبنی بر تأسیس بنیاد شهید انقلاب اسلامی (۱۳۵۸ ه‍.ش)",
+          "description_en": "Anniversary of the Issuance of Imam Khomeini's Order for the Establishment of the Martyr Foundation of the Islamic Revolution (1979)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 22,
+          "title_fa": "روز بزرگداشت شهدا",
+          "title_en": "Martyrs Commemoration Day",
+          "description_fa": "روز بزرگداشت شهدا",
+          "description_en": "Martyrs Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 23,
+          "title_fa": "روز صنعت طلا، جواهر، نقره و گوهرسنگ‌ها",
+          "title_en": "Gold, Jewelry, Silver and Gemstones Industry Day",
+          "description_fa": "روز صنعت طلا، جواهر، نقره و گوهرسنگ‌ها",
+          "description_en": "Gold, Jewelry, Silver and Gemstones Industry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 25,
+          "title_fa": "روز بزرگداشت پروین اعتصامی",
+          "title_en": "Parvin Etesami Commemoration Day",
+          "description_fa": "روز بزرگداشت پروین اعتصامی",
+          "description_en": "Parvin Etesami Commemoration Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 25,
+          "title_fa": "بمباران شیمیایی حلبچه",
+          "title_en": "Chemical Bombing of Halabja",
+          "description_fa": "بمباران شیمیایی حلبچه به دست ارتش بعث عراق (۱۳۶۶ ه‍.ش)",
+          "description_en": "Chemical Bombing of Halabja by the Iraqi Baathist Army (1988)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 29,
+          "title_fa": "روز ملی شدن صنعت نفت ایران",
+          "title_en": "Nationalization of the Iranian Oil Industry Day",
+          "description_fa": "روز ملی شدن صنعت نفت ایران (۱۳۲۹ ه‍.ش)",
+          "description_en": "Nationalization of the Iranian Oil Industry Day (1950)",
+          "is_holiday": true,
+          "priority": 2
+        },
+        {
+          "month": 1,
+          "day": 1,
+          "title_fa": "جشن نوروز، نوروز جمشیدی (جمشید پیشدادی) - ابتدای بهار",
+          "title_en": "Nowruz Festival, Jamshidi Nowruz (Jamshid Pishdadi) - Beginning of Spring",
+          "description_fa": "جشن نوروز، نوروز جمشیدی (جمشید پیشدادی) - ابتدای بهار",
+          "description_en": "Nowruz Festival, Jamshidi Nowruz (Jamshid Pishdadi) - Beginning of Spring",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 6,
+          "title_fa": "نوروز بزرگ (هودرو)، زادروز آشو زرتشت - روییدن مشی و مشیانه",
+          "title_en": "Greater Nowruz (Hordad), Birthday of Asho Zoroaster - Sprouting of Mashya and Mashyana",
+          "description_fa": "نوروز بزرگ (هودرو)، زادروز آشو زرتشت - روییدن مشی و مشیانه",
+          "description_en": "Greater Nowruz (Hordad), Birthday of Asho Zoroaster - Sprouting of Mashya and Mashyana",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 7,
+          "title_fa": "آیین نیایش پیر هریشت از ۷ تا ۱۱ فروردین",
+          "title_en": "Pir Harisht Worship Ritual from 7th to 11th of Farvardin",
+          "description_fa": "آیین نیایش پیر هریشت از ۷ تا ۱۱ فروردین",
+          "description_en": "Pir Harisht Worship Ritual from 7th to 11th of Farvardin",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 13,
+          "title_fa": "سیزده نوروز، سیزده‌بدر",
+          "title_en": "Thirteenth Nowruz, Sizdah Bedar",
+          "description_fa": "سیزده نوروز، سیزده‌بدر",
+          "description_en": "Thirteenth Nowruz, Sizdah Bedar",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 19,
+          "title_fa": "جشن فرودینگان",
+          "title_en": "Farvardin Festival",
+          "description_fa": "جشن فرودینگان",
+          "description_en": "Farvardin Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 2,
+          "title_fa": "جشن اردیبهشتگان، پوشیدن لباس سپید به نشانه پاکی",
+          "title_en": "Ordibehesht Festival, Wearing White Clothes as a Sign of Purity",
+          "description_fa": "جشن اردیبهشتگان، پوشیدن لباس سپید به نشانه پاکی",
+          "description_en": "Ordibehesht Festival, Wearing White Clothes as a Sign of Purity",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 10,
+          "title_fa": "جشن چلمو (چله بهار) - گاهان بار میدیوزرم‌گاه از ۱۰ تا ۱۴ اردیبهشت",
+          "title_en": "Chelleh Spring Festival - Gahanbar Maidyozarem from 10th to 14th of Ordibehesht",
+          "description_fa": "جشن چلمو (چله بهار) - گاهان بار میدیوزرم‌گاه از ۱۰ تا ۱۴ اردیبهشت",
+          "description_en": "Chelleh Spring Festival - Gahanbar Maidyozarem from 10th to 14th of Ordibehesht",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 19,
+          "title_fa": "جشن پنجاه بدر",
+          "title_en": "Panjah Bedar Festival",
+          "description_fa": "جشن پنجاه بدر",
+          "description_en": "Panjah Bedar Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 25,
+          "title_fa": "بزرگداشت استاد توس فردوسی بزرگ",
+          "title_en": "Commemoration of the Great Master Ferdowsi of Tus",
+          "description_fa": "بزرگداشت استاد توس فردوسی بزرگ",
+          "description_en": "Commemoration of the Great Master Ferdowsi of Tus",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 4,
+          "title_fa": "جشن خوردادگان، امشاسپند خورداد نگاهبان آبها",
+          "title_en": "Khordad Festival, Amesha Spenta Khordad Guardian of Waters",
+          "description_fa": "جشن خوردادگان، امشاسپند خورداد نگاهبان آبها",
+          "description_en": "Khordad Festival, Amesha Spenta Khordad Guardian of Waters",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 24,
+          "title_fa": "آیین نیایش ستی پیر و پیر سبز (چک چک)",
+          "title_en": "Seti Pir and Pir Sabz (Chek Chek) Worship Ritual",
+          "description_fa": "آیین نیایش ستی پیر و پیر سبز (چک چک)",
+          "description_en": "Seti Pir and Pir Sabz (Chek Chek) Worship Ritual",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 29,
+          "title_fa": "جشن ابتدای تیر ماه، آب پاشونک",
+          "title_en": "Beginning of Tir Month Festival, Ab Pashoonak",
+          "description_fa": "جشن ابتدای تیر ماه، آب پاشونک",
+          "description_en": "Beginning of Tir Month Festival, Ab Pashoonak",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 2,
+          "title_fa": "آیین نیایش پیر نارستانه",
+          "title_en": "Pir Narastaneh Worship Ritual",
+          "description_fa": "آیین نیایش پیر نارستانه",
+          "description_en": "Pir Narastaneh Worship Ritual",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 8,
+          "title_fa": "گاهان بار میدیوشهیم‌گاه از ۸ تا ۱۲ تیر",
+          "title_en": "Gahanbar Maidyoshahem from 8th to 12th of Tir",
+          "description_fa": "گاهان بار میدیوشهیم‌گاه از ۸ تا ۱۲ تیر",
+          "description_en": "Gahanbar Maidyoshahem from 8th to 12th of Tir",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 10,
+          "title_fa": "جشن تیرگان، آب پاشونک",
+          "title_en": "Tirgan Festival, Ab Pashoonak",
+          "description_fa": "جشن تیرگان، آب پاشونک",
+          "description_en": "Tirgan Festival, Ab Pashoonak",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 13,
+          "title_fa": "آیین نیایش پارس بانو از ۱۳ تا ۱۷ تیر",
+          "title_en": "Pars Banoo Worship Ritual from 13th to 17th of Tir",
+          "description_fa": "آیین نیایش پارس بانو از ۱۳ تا ۱۷ تیر",
+          "description_en": "Pars Banoo Worship Ritual from 13th to 17th of Tir",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 3,
+          "title_fa": "جشن امردادگان، امشاسپند امرداد نگاهبان رستنی‌ها",
+          "title_en": "Mordad Festival, Amesha Spenta Mordad Guardian of Plants",
+          "description_fa": "جشن امردادگان، امشاسپند امرداد نگاهبان رستنی‌ها",
+          "description_en": "Mordad Festival, Amesha Spenta Mordad Guardian of Plants",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 6,
+          "title_fa": "جشن چلهٔ تابستان",
+          "title_en": "Chelleh Summer Festival",
+          "description_fa": "جشن چلهٔ تابستان",
+          "description_en": "Chelleh Summer Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 12,
+          "title_fa": "آیین نیایش پیر نارکی از ۱۲ تا ۱۶ مرداد",
+          "title_en": "Pir Narki Worship Ritual from 12th to 16th of Mordad",
+          "description_fa": "آیین نیایش پیر نارکی از ۱۲ تا ۱۶ مرداد",
+          "description_en": "Pir Narki Worship Ritual from 12th to 16th of Mordad",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 30,
+          "title_fa": "جشن شهریورگان، امشاسپند شهریور نگاهبان فلزات",
+          "title_en": "Shahrivar Festival, Amesha Spenta Shahrivar Guardian of Metals",
+          "description_fa": "جشن شهریورگان، امشاسپند شهریور نگاهبان فلزات",
+          "description_en": "Shahrivar Festival, Amesha Spenta Shahrivar Guardian of Metals",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 3,
+          "title_fa": "جشن خزان",
+          "title_en": "Autumn Festival",
+          "description_fa": "جشن خزان",
+          "description_en": "Autumn Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 21,
+          "title_fa": "گاهان‌بار پتیه‌شهیم‌گاه از ۲۱ تا ۲۵ شهریور",
+          "title_en": "Gahanbar Paitishahem from 21st to 25th of Shahrivar",
+          "description_fa": "گاهان‌بار پتیه‌شهیم‌گاه از ۲۱ تا ۲۵ شهریور",
+          "description_en": "Gahanbar Paitishahem from 21st to 25th of Shahrivar",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 10,
+          "title_fa": "جشن مهرگان",
+          "title_en": "Mehregan Festival",
+          "description_fa": "جشن مهرگان",
+          "description_en": "Mehregan Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 4,
+          "title_fa": "جشن آبانگان",
+          "title_en": "Aban Festival",
+          "description_fa": "جشن آبانگان",
+          "description_en": "Aban Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 7,
+          "title_fa": "روز کوروش بزرگ",
+          "title_en": "Cyrus the Great Day",
+          "description_fa": "روز کوروش بزرگ",
+          "description_en": "Cyrus the Great Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 9,
+          "title_fa": "جشن پاییزانه",
+          "title_en": "Autumn Festival",
+          "description_fa": "جشن پاییزانه",
+          "description_en": "Autumn Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 21,
+          "title_fa": "جشن گالشی",
+          "title_en": "Galesh Festival",
+          "description_fa": "جشن گالشی",
+          "description_en": "Galesh Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 3,
+          "title_fa": "جشن آذرگان",
+          "title_en": "Azar Festival",
+          "description_fa": "جشن آذرگان",
+          "description_en": "Azar Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 25,
+          "title_fa": "اولین جشن دی‌گان",
+          "title_en": "First Degan Festival",
+          "description_fa": "اولین جشن دی‌گان",
+          "description_en": "First Degan Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 30,
+          "title_fa": "جشن شب یلدا",
+          "title_en": "Yalda Night Festival",
+          "description_fa": "جشن شب یلدا",
+          "description_en": "Yalda Night Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 2,
+          "title_fa": "دومین جشن دی‌گان",
+          "title_en": "Second Degan Festival",
+          "description_fa": "دومین جشن دی‌گان",
+          "description_en": "Second Degan Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 8,
+          "title_fa": "جشن سیر و سور",
+          "title_en": "Sire and Sour Festival",
+          "description_fa": "جشن سیر و سور",
+          "description_en": "Sire and Sour Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 9,
+          "title_fa": "سومین جشن دی‌گان",
+          "title_en": "Third Degan Festival",
+          "description_fa": "سومین جشن دی‌گان",
+          "description_en": "Third Degan Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 17,
+          "title_fa": "چهارمین جشن دی‌گان",
+          "title_en": "Fourth Degan Festival",
+          "description_fa": "چهارمین جشن دی‌گان",
+          "description_en": "Fourth Degan Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 26,
+          "title_fa": "جشن بهمنگان، روز پدر، بهمن (منش نیک) امشاسپند",
+          "title_en": "Bahman Festival, Father's Day, Bahman (Good Creation) Amesha Spenta",
+          "description_fa": "جشن بهمنگان، روز پدر، بهمن (منش نیک) امشاسپند",
+          "description_en": "Bahman Festival, Father's Day, Bahman (Good Creation) Amesha Spenta",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 29,
+          "title_fa": "جشن نوسده",
+          "title_en": "Nosdeh Festival",
+          "description_fa": "جشن نوسده",
+          "description_en": "Nosdeh Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 9,
+          "title_fa": "جشن میانهٔ زمستان",
+          "title_en": "Mid-Winter Festival",
+          "description_fa": "جشن میانهٔ زمستان",
+          "description_en": "Mid-Winter Festival",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 10,
+          "title_fa": "جشن سده، آتش افروزی به هنگام غروب آفتاب",
+          "title_en": "Sadeh Festival, Fire Lighting at Sunset",
+          "description_fa": "جشن سده، آتش افروزی به هنگام غروب آفتاب",
+          "description_en": "Sadeh Festival, Fire Lighting at Sunset",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 29,
+          "title_fa": "جشن اسفندگان، روز مادر و روز عشق پاک",
+          "title_en": "Esfand Festival, Mother's Day and Pure Love Day",
+          "description_fa": "جشن اسفندگان، روز مادر و روز عشق پاک",
+          "description_en": "Esfand Festival, Mother's Day and Pure Love Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 14,
+          "title_fa": "جشن گلدان (اینجه، رسیدگی به امور نباتات)",
+          "title_en": "Golgan Festival (Inje, Attending to Plant Affairs)",
+          "description_fa": "جشن گلدان (اینجه، رسیدگی به امور نباتات)",
+          "description_en": "Golgan Festival (Inje, Attending to Plant Affairs)",
+          "is_holiday": false,
+          "priority": 3
+        }
+      ],
+      "floating_events": [
+        {
+          "rule": "last_wednesday_of_year",
+          "title_fa": "چهارشنبه‌سوری",
+          "title_en": "Chaharshanbe Suri",
+          "description_fa": "جشن آتش در آخرین چهارشنبه سال",
+          "description_en": "Fire festival on the last Wednesday of the year",
+          "is_holiday": false,
+          "priority": 2
+        },
+        {
+          "rule": "yalda",
+          "title_fa": "شب یلدا",
+          "title_en": "Yalda Night",
+          "description_fa": "بلندترین شب سال",
+          "description_en": "Longest night of the year",
+          "is_holiday": false,
+          "priority": 3
+        }
+      ]
+    },
+    "gregorian": {
+      "fixed_events": [
+        {
+          "month": 1,
+          "day": 4,
+          "title_fa": "روز جهانی بریل",
+          "title_en": "World Braille Day",
+          "description_fa": "روز جهانی بریل",
+          "description_en": "World Braille Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 24,
+          "title_fa": "روز جهانی آموزش",
+          "title_en": "International Day of Education",
+          "description_fa": "روز جهانی آموزش",
+          "description_en": "International Day of Education",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 2,
+          "title_fa": "روز جهانی تالاب‌ها",
+          "title_en": "World Wetlands Day",
+          "description_fa": "روز جهانی تالاب‌ها",
+          "description_en": "World Wetlands Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 4,
+          "title_fa": "روز جهانی سرطان",
+          "title_en": "World Cancer Day",
+          "description_fa": "روز جهانی سرطان",
+          "description_en": "World Cancer Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 6,
+          "title_fa": "روز جهانی مبارزه با ناقص‌سازی زنان",
+          "title_en": "International Day of Zero Tolerance for Female Genital Mutilation",
+          "description_fa": "روز جهانی مبارزه با ناقص‌سازی زنان",
+          "description_en": "International Day of Zero Tolerance for Female Genital Mutilation",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 10,
+          "title_fa": "روز جهانی حبوبات",
+          "title_en": "World Pulses Day",
+          "description_fa": "روز جهانی حبوبات",
+          "description_en": "World Pulses Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 11,
+          "title_fa": "روز جهانی زن و دختر در علم",
+          "title_en": "International Day of Women and Girls in Science",
+          "description_fa": "روز جهانی زن و دختر در علم",
+          "description_en": "International Day of Women and Girls in Science",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 13,
+          "title_fa": "روز جهانی رادیو",
+          "title_en": "World Radio Day",
+          "description_fa": "روز جهانی رادیو",
+          "description_en": "World Radio Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 20,
+          "title_fa": "روز جهانی عدالت اجتماعی",
+          "title_en": "World Day of Social Justice",
+          "description_fa": "روز جهانی عدالت اجتماعی",
+          "description_en": "World Day of Social Justice",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 2,
+          "day": 21,
+          "title_fa": "روز جهانی زبان مادری",
+          "title_en": "International Mother Language Day",
+          "description_fa": "روز جهانی زبان مادری",
+          "description_en": "International Mother Language Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 1,
+          "title_fa": "روز جهانی بدون تبعیض",
+          "title_en": "Zero Discrimination Day",
+          "description_fa": "روز جهانی بدون تبعیض",
+          "description_en": "Zero Discrimination Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 3,
+          "title_fa": "روز جهانی حیات وحش",
+          "title_en": "World Wildlife Day",
+          "description_fa": "روز جهانی حیات وحش",
+          "description_en": "World Wildlife Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 8,
+          "title_fa": "روز جهانی زن",
+          "title_en": "International Women's Day",
+          "description_fa": "روز جهانی زن",
+          "description_en": "International Women's Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 20,
+          "title_fa": "روز جهانی شادی",
+          "title_en": "International Day of Happiness",
+          "description_fa": "روز جهانی شادی",
+          "description_en": "International Day of Happiness",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 21,
+          "title_fa": "روز جهانی شعر",
+          "title_en": "World Poetry Day",
+          "description_fa": "روز جهانی شعر",
+          "description_en": "World Poetry Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 21,
+          "title_fa": "روز جهانی سندروم داون",
+          "title_en": "World Down Syndrome Day",
+          "description_fa": "روز جهانی سندروم داون",
+          "description_en": "World Down Syndrome Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 21,
+          "title_fa": "روز بین‌المللی جنگل‌ها",
+          "title_en": "International Day of Forests",
+          "description_fa": "روز بین‌المللی جنگل‌ها",
+          "description_en": "International Day of Forests",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 24,
+          "title_fa": "روز جهانی سل",
+          "title_en": "World Tuberculosis Day",
+          "description_fa": "روز جهانی سل",
+          "description_en": "World Tuberculosis Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 24,
+          "title_fa": "روز بین‌المللی حق بر صحت و درستی دربارهٔ نقض فاحش حقوق بشر و منزلت قربانیان",
+          "title_en": "International Day for the Right to the Truth concerning Gross Human Rights Violations and for the Dignity of Victims",
+          "description_fa": "روز بین‌المللی حق بر صحت و درستی دربارهٔ نقض فاحش حقوق بشر و منزلت قربانیان",
+          "description_en": "International Day for the Right to the Truth concerning Gross Human Rights Violations and for the Dignity of Victims",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 25,
+          "title_fa": "روز بین‌المللی یادبود قربانیان بردگی و تجارت برده از آن سوی اقیانوس اطلس",
+          "title_en": "International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade",
+          "description_fa": "روز بین‌المللی یادبود قربانیان بردگی و تجارت برده از آن سوی اقیانوس اطلس",
+          "description_en": "International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 27,
+          "title_fa": "روز جهانی تئاتر",
+          "title_en": "World Theatre Day",
+          "description_fa": "روز جهانی تئاتر",
+          "description_en": "World Theatre Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 2,
+          "title_fa": "روز جهانی کتاب کودک",
+          "title_en": "International Children's Book Day",
+          "description_fa": "روز جهانی کتاب کودک",
+          "description_en": "International Children's Book Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 7,
+          "title_fa": "روز جهانی کارتونیست‌ها",
+          "title_en": "World Cartoonists' Day",
+          "description_fa": "روز جهانی کارتونیست‌ها",
+          "description_en": "World Cartoonists' Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 7,
+          "title_fa": "روز جهانی سلامت",
+          "title_en": "World Health Day",
+          "description_fa": "روز جهانی سلامت",
+          "description_en": "World Health Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 15,
+          "title_fa": "روز جهانی هنر (سالروز تولد داوینچی)",
+          "title_en": "World Art Day (Leonardo da Vinci's Birthday)",
+          "description_fa": "روز جهانی هنر (سالروز تولد داوینچی)",
+          "description_en": "World Art Day (Leonardo da Vinci's Birthday)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 19,
+          "title_fa": "روز جهانی کبد",
+          "title_en": "World Liver Day",
+          "description_fa": "روز جهانی کبد",
+          "description_en": "World Liver Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 22,
+          "title_fa": "روز جهانی زمین پاک",
+          "title_en": "International Mother Earth Day",
+          "description_fa": "روز جهانی زمین پاک",
+          "description_en": "International Mother Earth Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 23,
+          "title_fa": "روز جهانی کتاب و حق مؤلف",
+          "title_en": "World Book and Copyright Day",
+          "description_fa": "روز جهانی کتاب و حق مؤلف",
+          "description_en": "World Book and Copyright Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 25,
+          "title_fa": "روز جهانی مالاریا",
+          "title_en": "World Malaria Day",
+          "description_fa": "روز جهانی مالاریا",
+          "description_en": "World Malaria Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 27,
+          "title_fa": "روز جهانی گرافیک",
+          "title_en": "World Graphics Day",
+          "description_fa": "روز جهانی گرافیک",
+          "description_en": "World Graphics Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 28,
+          "title_fa": "روز جهانی ایمنی و بهداشت حرفه‌ای",
+          "title_en": "World Day for Safety and Health at Work",
+          "description_fa": "روز جهانی ایمنی و بهداشت حرفه‌ای",
+          "description_en": "World Day for Safety and Health at Work",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 3,
+          "title_fa": "روز جهانی آزادی مطبوعات",
+          "title_en": "World Press Freedom Day",
+          "description_fa": "روز جهانی آزادی مطبوعات",
+          "description_en": "World Press Freedom Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 12,
+          "title_fa": "روز جهانی پرستار",
+          "title_en": "International Nurses Day",
+          "description_fa": "روز جهانی پرستار",
+          "description_en": "International Nurses Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 12,
+          "title_fa": "روز جهانی زنان در ریاضیات",
+          "title_en": "International Day of Women in Mathematics",
+          "description_fa": "روز جهانی زنان در ریاضیات",
+          "description_en": "International Day of Women in Mathematics",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 15,
+          "title_fa": "روز جهانی خانواده",
+          "title_en": "International Day of Families",
+          "description_fa": "روز جهانی خانواده",
+          "description_en": "International Day of Families",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 16,
+          "title_fa": "روز جهانی پسران",
+          "title_en": "World Day of Boys",
+          "description_fa": "روز جهانی پسران",
+          "description_en": "World Day of Boys",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 20,
+          "title_fa": "روز جهانی زنبور",
+          "title_en": "World Bee Day",
+          "description_fa": "روز جهانی زنبور",
+          "description_en": "World Bee Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 29,
+          "title_fa": "روز جهانی حافظان صلح ملل متحد",
+          "title_en": "International Day of United Nations Peacekeepers",
+          "description_fa": "روز جهانی حافظان صلح ملل متحد",
+          "description_en": "International Day of United Nations Peacekeepers",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 4,
+          "title_fa": "روز جهانی حمایت از کودکان قربانی خشونت",
+          "title_en": "World Day of Support for Victims of Child Abuse",
+          "description_fa": "روز جهانی حمایت از کودکان قربانی خشونت",
+          "description_en": "World Day of Support for Victims of Child Abuse",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 10,
+          "title_fa": "روز جهانی صنایع دستی",
+          "title_en": "World Crafts Day",
+          "description_fa": "روز جهانی صنایع دستی",
+          "description_en": "World Crafts Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 12,
+          "title_fa": "روز جهانی منع کار کودکان",
+          "title_en": "World Day Against Child Labour",
+          "description_fa": "روز جهانی منع کار کودکان",
+          "description_en": "World Day Against Child Labour",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 14,
+          "title_fa": "روز جهانی اهدای خون",
+          "title_en": "World Blood Donor Day",
+          "description_fa": "روز جهانی اهدای خون",
+          "description_en": "World Blood Donor Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 20,
+          "title_fa": "روز جهانی پناهندگان",
+          "title_en": "World Refugee Day",
+          "description_fa": "روز جهانی پناهندگان",
+          "description_en": "World Refugee Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 21,
+          "title_fa": "روز جهانی موسیقی",
+          "title_en": "World Music Day",
+          "description_fa": "روز جهانی موسیقی",
+          "description_en": "World Music Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 26,
+          "title_fa": "روز جهانی قربانیان خشونت",
+          "title_en": "International Day for Victims of Violence",
+          "description_fa": "روز جهانی قربانیان خشونت",
+          "description_en": "International Day for Victims of Violence",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 7,
+          "day": 11,
+          "title_fa": "روز جهانی جمعیت",
+          "title_en": "World Population Day",
+          "description_fa": "روز جهانی جمعیت",
+          "description_en": "World Population Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 12,
+          "title_fa": "روز جهانی جوانان",
+          "title_en": "International Youth Day",
+          "description_fa": "روز جهانی جوانان",
+          "description_en": "International Youth Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 13,
+          "title_fa": "روز جهانی چپ‌دستان",
+          "title_en": "International Left-Handers Day",
+          "description_fa": "روز جهانی چپ‌دستان",
+          "description_en": "International Left-Handers Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 19,
+          "title_fa": "روز جهانی انسان دوستی",
+          "title_en": "World Humanitarian Day",
+          "description_fa": "روز جهانی انسان دوستی",
+          "description_en": "World Humanitarian Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 19,
+          "title_fa": "روز جهانی عکاسی",
+          "title_en": "World Photography Day",
+          "description_fa": "روز جهانی عکاسی",
+          "description_en": "World Photography Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 29,
+          "title_fa": "روز جهانی مبارزه با آزمایش‌های هسته‌ای",
+          "title_en": "International Day against Nuclear Tests",
+          "description_fa": "روز جهانی مبارزه با آزمایش‌های هسته‌ای",
+          "description_en": "International Day against Nuclear Tests",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 8,
+          "title_fa": "روز جهانی باسوادی",
+          "title_en": "International Literacy Day",
+          "description_fa": "روز جهانی باسوادی",
+          "description_en": "International Literacy Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 10,
+          "title_fa": "روز جهانی جلوگیری از خودکشی",
+          "title_en": "World Suicide Prevention Day",
+          "description_fa": "روز جهانی جلوگیری از خودکشی",
+          "description_en": "World Suicide Prevention Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 15,
+          "title_fa": "روز جهانی مردم‌سالاری",
+          "title_en": "International Day of Democracy",
+          "description_fa": "روز جهانی مردم‌سالاری",
+          "description_en": "International Day of Democracy",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 16,
+          "title_fa": "روز جهانی حفاظت از لایهٔ اُزن",
+          "title_en": "International Day for the Preservation of the Ozone Layer",
+          "description_fa": "روز جهانی حفاظت از لایهٔ اُزن",
+          "description_en": "International Day for the Preservation of the Ozone Layer",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 21,
+          "title_fa": "روز جهانی آلزایمر",
+          "title_en": "World Alzheimer's Day",
+          "description_fa": "روز جهانی آلزایمر",
+          "description_en": "World Alzheimer's Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 21,
+          "title_fa": "روز جهانی صلح",
+          "title_en": "International Day of Peace",
+          "description_fa": "روز جهانی صلح",
+          "description_en": "International Day of Peace",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 30,
+          "title_fa": "روز جهانی ترجمه",
+          "title_en": "International Translation Day",
+          "description_fa": "روز جهانی ترجمه",
+          "description_en": "International Translation Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 1,
+          "title_fa": "روز بین‌المللی قهوه",
+          "title_en": "International Coffee Day",
+          "description_fa": "روز بین‌المللی قهوه",
+          "description_en": "International Coffee Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 5,
+          "title_fa": "روز جهانی معلم",
+          "title_en": "World Teachers' Day",
+          "description_fa": "روز جهانی معلم",
+          "description_en": "World Teachers' Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 10,
+          "title_fa": "روز جهانی بهداشت روان",
+          "title_en": "World Mental Health Day",
+          "description_fa": "روز جهانی بهداشت روان",
+          "description_en": "World Mental Health Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 11,
+          "title_fa": "روز جهانی دختران",
+          "title_en": "International Day of the Girl Child",
+          "description_fa": "روز جهانی دختران",
+          "description_en": "International Day of the Girl Child",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 24,
+          "title_fa": "روز ملل متحد و روز جهانی توسعه اطلاعات",
+          "title_en": "United Nations Day and World Development Information Day",
+          "description_fa": "روز ملل متحد و روز جهانی توسعه اطلاعات",
+          "description_en": "United Nations Day and World Development Information Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 25,
+          "title_fa": "روز جهانی هنرمند",
+          "title_en": "World Artists' Day",
+          "description_fa": "روز جهانی هنرمند",
+          "description_en": "World Artists' Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 27,
+          "title_fa": "روز جهانی میراث سمعی و بصری",
+          "title_en": "World Day for Audiovisual Heritage",
+          "description_fa": "روز جهانی میراث سمعی و بصری",
+          "description_en": "World Day for Audiovisual Heritage",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 27,
+          "title_fa": "روز جهانی کاردرمانی",
+          "title_en": "World Occupational Therapy Day",
+          "description_fa": "روز جهانی کاردرمانی",
+          "description_en": "World Occupational Therapy Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 31,
+          "title_fa": "روز جهانی شهرها",
+          "title_en": "World Cities Day",
+          "description_fa": "روز جهانی شهرها",
+          "description_en": "World Cities Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 31,
+          "title_fa": "جشن هالووین",
+          "title_en": "Halloween",
+          "description_fa": "جشن هالووین",
+          "description_en": "Halloween",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 6,
+          "title_fa": "روز بین‌المللی پیشگیری از سوء استفاده از محیط زیست در جنگ و مناقشات مسلحانه",
+          "title_en": "International Day for Preventing the Exploitation of the Environment in War and Armed Conflict",
+          "description_fa": "روز بین‌المللی پیشگیری از سوء استفاده از محیط زیست در جنگ و مناقشات مسلحانه",
+          "description_en": "International Day for Preventing the Exploitation of the Environment in War and Armed Conflict",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 10,
+          "title_fa": "روز جهانی حسابداری",
+          "title_en": "World Accounting Day",
+          "description_fa": "روز جهانی حسابداری",
+          "description_en": "World Accounting Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 14,
+          "title_fa": "روز جهانی دیابت",
+          "title_en": "World Diabetes Day",
+          "description_fa": "روز جهانی دیابت",
+          "description_en": "World Diabetes Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 19,
+          "title_fa": "روز جهانی مرد",
+          "title_en": "International Men's Day",
+          "description_fa": "روز جهانی مرد",
+          "description_en": "International Men's Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 21,
+          "title_fa": "روز جهانی تلویزیون",
+          "title_en": "World Television Day",
+          "description_fa": "روز جهانی تلویزیون",
+          "description_en": "World Television Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 25,
+          "title_fa": "روز جهانی مبارزه با خشونت علیه زنان",
+          "title_en": "International Day for the Elimination of Violence against Women",
+          "description_fa": "روز جهانی مبارزه با خشونت علیه زنان",
+          "description_en": "International Day for the Elimination of Violence against Women",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 29,
+          "title_fa": "روز جهانی همبستگی با مردم فلسطین",
+          "title_en": "International Day of Solidarity with the Palestinian People",
+          "description_fa": "روز جهانی همبستگی با مردم فلسطین",
+          "description_en": "International Day of Solidarity with the Palestinian People",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 2,
+          "title_fa": "روز جهانی لغو برده‌داری",
+          "title_en": "International Day for the Abolition of Slavery",
+          "description_fa": "روز جهانی لغو برده‌داری",
+          "description_en": "International Day for the Abolition of Slavery",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 5,
+          "title_fa": "روز جهانی داوطلبان پیشرفت اجتماعی",
+          "title_en": "International Volunteer Day for Economic and Social Development",
+          "description_fa": "روز جهانی داوطلبان پیشرفت اجتماعی",
+          "description_en": "International Volunteer Day for Economic and Social Development",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 9,
+          "title_fa": "روز جهانی مبارزه با فساد",
+          "title_en": "International Anti-Corruption Day",
+          "description_fa": "روز جهانی مبارزه با فساد",
+          "description_en": "International Anti-Corruption Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 10,
+          "title_fa": "روز جهانی حقوق بشر",
+          "title_en": "Human Rights Day",
+          "description_fa": "روز جهانی حقوق بشر",
+          "description_en": "Human Rights Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 11,
+          "title_fa": "روز جهانی کوهستان",
+          "title_en": "International Mountain Day",
+          "description_fa": "روز جهانی کوهستان",
+          "description_en": "International Mountain Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 1,
+          "title_fa": "آغاز سال میلادی",
+          "title_en": "Beginning of the Gregorian Year",
+          "description_fa": "آغاز سال میلادی",
+          "description_en": "Beginning of the Gregorian Year",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 1,
+          "day": 26,
+          "title_fa": "روز جهانی گمرک",
+          "title_en": "World Customs Day",
+          "description_fa": "روز جهانی گمرک",
+          "description_en": "World Customs Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 22,
+          "title_fa": "روز جهانی آب",
+          "title_en": "World Water Day",
+          "description_fa": "روز جهانی آب",
+          "description_en": "World Water Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 3,
+          "day": 23,
+          "title_fa": "روز جهانی هواشناسی",
+          "title_en": "World Meteorological Day",
+          "description_fa": "روز جهانی هواشناسی",
+          "description_en": "World Meteorological Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 4,
+          "day": 5,
+          "title_fa": "روز جهانی کودک فلسطینی",
+          "title_en": "World Palestinian Child's Day",
+          "description_fa": "روز جهانی کودک فلسطینی",
+          "description_en": "World Palestinian Child's Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 1,
+          "title_fa": "روز جهانی کار و کارگر",
+          "title_en": "World Labor Day",
+          "description_fa": "روز جهانی کار و کارگر",
+          "description_en": "World Labor Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 5,
+          "title_fa": "روز جهانی ماما",
+          "title_en": "International Day of the Midwife",
+          "description_fa": "روز جهانی ماما",
+          "description_en": "International Day of the Midwife",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 8,
+          "title_fa": "روز جهانی صلیب سرخ و هلال احمر",
+          "title_en": "World Red Cross and Red Crescent Day",
+          "description_fa": "روز جهانی صلیب سرخ و هلال احمر",
+          "description_en": "World Red Cross and Red Crescent Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 18,
+          "title_fa": "روز جهانی موزه و میراث فرهنگی",
+          "title_en": "International Museum Day",
+          "description_fa": "روز جهانی موزه و میراث فرهنگی",
+          "description_en": "International Museum Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 5,
+          "day": 31,
+          "title_fa": "روز جهانی بدون دخانیات",
+          "title_en": "World No Tobacco Day",
+          "description_fa": "روز جهانی بدون دخانیات",
+          "description_en": "World No Tobacco Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 1,
+          "title_fa": "روز جهانی والدین",
+          "title_en": "Global Day of Parents",
+          "description_fa": "روز جهانی والدین",
+          "description_en": "Global Day of Parents",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 5,
+          "title_fa": "روز جهانی محیط زیست",
+          "title_en": "World Environment Day",
+          "description_fa": "روز جهانی محیط زیست",
+          "description_en": "World Environment Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 17,
+          "title_fa": "روز جهانی بیابان‌زدایی",
+          "title_en": "World Day to Combat Desertification",
+          "description_fa": "روز جهانی بیابان‌زدایی",
+          "description_en": "World Day to Combat Desertification",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 6,
+          "day": 26,
+          "title_fa": "روز جهانی مبارزه با مواد مخدر",
+          "title_en": "International Day Against Drug Abuse",
+          "description_fa": "روز جهانی مبارزه با مواد مخدر",
+          "description_en": "International Day Against Drug Abuse",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 1,
+          "title_fa": "روز جهانی شیر مادر",
+          "title_en": "World Breastfeeding Week",
+          "description_fa": "روز جهانی شیر مادر",
+          "description_en": "World Breastfeeding Week",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 6,
+          "title_fa": "انفجار بمب اتمی آمریکا در هیروشیما",
+          "title_en": "US Atomic Bombing of Hiroshima",
+          "description_fa": "انفجار بمب اتمی آمریکا در هیروشیما با بیش از ۱۶۰هزار کشته و مجروح (۱۹۴۵ میلادی)",
+          "description_en": "US Atomic Bombing of Hiroshima with over 160,000 casualties (1945)",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 8,
+          "day": 21,
+          "title_fa": "روز جهانی مسجد",
+          "title_en": "World Mosque Day",
+          "description_fa": "روز جهانی مسجد",
+          "description_en": "World Mosque Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 27,
+          "title_fa": "روز جهانی جهانگردی",
+          "title_en": "World Tourism Day",
+          "description_fa": "روز جهانی جهانگردی",
+          "description_en": "World Tourism Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 30,
+          "title_fa": "روز جهانی دریانوردی",
+          "title_en": "World Maritime Day",
+          "description_fa": "روز جهانی دریانوردی",
+          "description_en": "World Maritime Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 9,
+          "day": 30,
+          "title_fa": "روز جهانی ناشنوایان",
+          "title_en": "International Day of the Deaf",
+          "description_fa": "روز جهانی ناشنوایان",
+          "description_en": "International Day of the Deaf",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 1,
+          "title_fa": "روز جهانی سالمندان",
+          "title_en": "International Day of Older Persons",
+          "description_fa": "روز جهانی سالمندان",
+          "description_en": "International Day of Older Persons",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 8,
+          "title_fa": "روز جهانی کودک",
+          "title_en": "Universal Children's Day",
+          "description_fa": "روز جهانی کودک",
+          "description_en": "Universal Children's Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 9,
+          "title_fa": "روز جهانی پست",
+          "title_en": "World Post Day",
+          "description_fa": "روز جهانی پست",
+          "description_en": "World Post Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 14,
+          "title_fa": "روز جهانی استاندارد",
+          "title_en": "World Standards Day",
+          "description_fa": "روز جهانی استاندارد",
+          "description_en": "World Standards Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 15,
+          "title_fa": "روز جهانی نابینایان (عصای سفید)",
+          "title_en": "White Cane Safety Day",
+          "description_fa": "روز جهانی نابینایان (عصای سفید)",
+          "description_en": "White Cane Safety Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 10,
+          "day": 16,
+          "title_fa": "روز جهانی غذا",
+          "title_en": "World Food Day",
+          "description_fa": "روز جهانی غذا",
+          "description_en": "World Food Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 11,
+          "day": 10,
+          "title_fa": "روز جهانی علم در خدمت صلح و توسعه",
+          "title_en": "World Science Day for Peace and Development",
+          "description_fa": "روز جهانی علم در خدمت صلح و توسعه",
+          "description_en": "World Science Day for Peace and Development",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 1,
+          "title_fa": "روز جهانی مبارزه با ایدز",
+          "title_en": "World AIDS Day",
+          "description_fa": "روز جهانی مبارزه با ایدز",
+          "description_en": "World AIDS Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 3,
+          "title_fa": "روز جهانی معلولان",
+          "title_en": "International Day of Persons with Disabilities",
+          "description_fa": "روز جهانی معلولان",
+          "description_en": "International Day of Persons with Disabilities",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 7,
+          "title_fa": "روز جهانی هواپیمایی",
+          "title_en": "International Civil Aviation Day",
+          "description_fa": "روز جهانی هواپیمایی",
+          "description_en": "International Civil Aviation Day",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "month": 12,
+          "day": 25,
+          "title_fa": "ولادت حضرت عیسی مسیح (ع)",
+          "title_en": "Birth of Jesus Christ (AS)",
+          "description_fa": "ولادت حضرت عیسی مسیح (ع)",
+          "description_en": "Birth of Jesus Christ (AS)",
+          "is_holiday": false,
+          "priority": 3
+        }
+      ],
+      "floating_events": [
+        {
+          "rule": "easter",
+          "title_fa": "عید پاک",
+          "title_en": "Easter",
+          "description_fa": "رستاخیز مسیح",
+          "description_en": "Resurrection of Jesus Christ",
+          "is_holiday": false,
+          "priority": 2
+        },
+        {
+          "rule": "mothers_day_gregorian",
+          "title_fa": "روز مادر (میلادی)",
+          "title_en": "Mother's Day",
+          "description_fa": "بزرگداشت مقام مادر",
+          "description_en": "Celebration of mothers",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "rule": "fathers_day_gregorian",
+          "title_fa": "روز پدر (میلادی)",
+          "title_en": "Father's Day",
+          "description_fa": "بزرگداشت مقام پدر",
+          "description_en": "Celebration of fathers",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "rule": "thanksgiving_usa",
+          "title_fa": "روز شکرگزاری - آمریکا",
+          "title_en": "Thanksgiving (USA)",
+          "description_fa": "جشن شکرگزاری در آمریکا",
+          "description_en": "American Thanksgiving celebration",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "rule": "labor_day_usa",
+          "title_fa": "روز کار - آمریکا/کانادا",
+          "title_en": "Labor Day (USA/Canada)",
+          "description_fa": "جشن روز کارگران",
+          "description_en": "Celebration of workers",
+          "is_holiday": false,
+          "priority": 3
+        },
+        {
+          "rule": "black_friday",
+          "title_fa": "جمعه سیاه",
+          "title_en": "Black Friday",
+          "description_fa": "فروش ویژه پس از شکرگزاری",
+          "description_en": "Shopping day after Thanksgiving",
+          "is_holiday": false,
+          "priority": 2
+        },
+        {
+          "rule": "cyber_monday",
+          "title_fa": "دوشنبه سایبری",
+          "title_en": "Cyber Monday",
+          "description_fa": "فروش آنلاین ویژه",
+          "description_en": "Online shopping day",
+          "is_holiday": false,
+          "priority": 2
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2025-10-23",
+    "supported_calendars": [
+        "persian",
+        "gregorian"
+    ],
+    "supported_languages": [
+        "fa",
+        "en"
+    ],
+    "author": "Mehdi Dimyadi",
+    "website": [
+        "https://dimyadi.ir",
+        "https://roozegaar.ir"
+    ],
+    "repository": "https://github.com/MEHDIMYADI",
+    "copyright": "Copyright (c) 2024 Mehdi Dimyadi",
+    "api_name": "Roozegaar API"
+  }
+}
