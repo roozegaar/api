@@ -68,36 +68,16 @@ async function getMonthlyEvents() {
 			total_holidays: monthlyEvents.filter(event => event.is_holiday).length,
 			days_with_events: Object.keys(eventsByDay).length
 		};
-		return outputResult(result);
+		document.body.innerHTML = `<pre>${JSON.stringify(result, null, 2)}</pre>`;
+		return result;
 	} catch(error) {
-		return outputResult({
+		const errorResult = {
 			error: 'خطا در دریافت داده‌ها',
 			message: error.message
-		});
+		};
+		document.body.innerHTML = `<pre>${JSON.stringify(errorResult, null, 2)}</pre>`;
+		return errorResult;
 	}
 }
-
-/**
- * خروجی‌دهنده هوشمند
- * اگر در مرورگر باز شده → در صفحه نمایش بده
- * اگر از fetch صدا زده شده → فقط JSON برگردون
- */
-function outputResult(obj) {
-    const json = JSON.stringify(obj, null, 2);
-    const isDirect = window.top === window && !window.opener;
-
-    if (isDirect) {
-        // در مرورگر مستقیم باز شده
-        document.body.innerHTML = `<pre>${json}</pre>`;
-    } else {
-        // از طریق fetch یا iframe صدا زده شده → فقط JSON
-        document.open();
-        document.write(json);
-        document.close();
-    }
-
-    return obj;
-}
-
 // اجرای تابع
 getMonthlyEvents();
