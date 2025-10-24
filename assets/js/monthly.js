@@ -83,15 +83,20 @@ async function getMonthlyEvents() {
  * اگر از fetch صدا زده شده → فقط JSON برگردون
  */
 function outputResult(obj) {
-	if (window.opener || document.referrer === '') {
-		// در مرورگر مستقیم باز شده
-		document.body.innerHTML = `<pre>${JSON.stringify(obj, null, 2)}</pre>`;
-	} else {
-		// از طریق fetch صدا زده شده
-		const json = JSON.stringify(obj);
-		document.write(json);
-	}
-	return obj;
+    const json = JSON.stringify(obj, null, 2);
+    const isDirect = window.top === window && !window.opener;
+
+    if (isDirect) {
+        // در مرورگر مستقیم باز شده
+        document.body.innerHTML = `<pre>${json}</pre>`;
+    } else {
+        // از طریق fetch یا iframe صدا زده شده → فقط JSON
+        document.open();
+        document.write(json);
+        document.close();
+    }
+
+    return obj;
 }
 
 // اجرای تابع
